@@ -10,6 +10,20 @@ took the course before you.
 Anyone taking CSE 301 can study from it. If you take the course, your notes belong
 here too — see [Taking notes](#taking-notes).
 
+## Midterm preparation · Fall 2026-2027
+
+Start with the [lab's topic-by-topic study path](https://akdenizos.org/lab/cse-301/):
+learn the idea, work a small example, then solve a past question from that topic.
+Scope: **Lectures 1–7**, including the relevant HW1–HW4 and section exercises.
+
+After studying the topics, solve the **[past midterm forms A–D](exams/2026-2027/cancelled-midterm/README.md)**,
+then check the **[worked solutions and paper-exam plan](exams/2026-2027/cancelled-midterm/solutions.md)**
+or use the **[interactive lab review](https://akdenizos.org/lab/cse-301/midterm-review.html)**.
+The solutions are a student study resource, not an official answer key.
+
+The exam will be on paper; **date, time and rooms have not yet been announced**.
+See the [exam announcements](resources/2026-2027-fall/Algo_Midterm_Cancellation.md).
+
 ## How to study with this repository
 
 **1. Start from the lecture you are at.** [`lectures/`](lectures/) has one file per
@@ -99,7 +113,7 @@ is the shared plan and it should reflect reality. Keep `lectures/` and
 | Term | Instructor | What exists |
 |------|-----------|-------------|
 | Fall 2025-2026 | Hüseyin Gökhan Akçay | [resources/2025-2026-fall/](resources/2025-2026-fall/): syllabus, 12 lecture slide decks plus `dp_examples.pdf` (`excluded-from-2025-final/` holds lecture08 and lecture09, dropped from the final's scope), lab questions for 4 groups plus pre-lab exercises, biweekly contest, standalone exercises. Outline and grading in [course-info.md](course-info.md#fall-2025-2026-as-taught). Graded final pages in [exams/2025-2026/](exams/2025-2026/). Efe's contest assignment with Burak Yalçın in [assignments/2025-2026-fall-efe-kurucay/](assignments/2025-2026-fall-efe-kurucay/). |
-| Fall 2026-2027 | TBD — fill in during week 1 | Schedule TBD · Midterm TBD · Final TBD. Student guide in [resources/2026-2027-fall/](resources/2026-2027-fall/). Efe — notes in every week file. Exam papers from this term go in `exams/2026-2027/`. |
+| Fall 2026-2027 | TBD — fill in during week 1 | Schedule TBD · Paper midterm date/time/rooms TBD · [exam preparation](exams/2026-2027/cancelled-midterm/solutions.md) · Final TBD. Student guide in [resources/2026-2027-fall/](resources/2026-2027-fall/). Efe — notes in every week file. Exam papers from this term go in `exams/2026-2027/`. |
 | undated | unknown | Student submissions, reference homeworks, an analysis assignment and 2023 scans in [assignments/undated-unattributed/](assignments/undated-unattributed/) — see [assignments/README.md](assignments/README.md). One student's week 1 notes are in [lectures/02](lectures/02-asymptotics-and-mergesort.md#notes--unknown-student-undated). Undated exam paper in [exams/undated/](exams/undated/). |
 
 

@@ -13,6 +13,7 @@ Sub-folders inside a year are folded into the filename: `2023-2024/midterm-*.jpe
 | [2021-2022](2021-2022/) | `final.pdf`, `final-alt.pdf` | Two final papers |
 | [2023-2024](2023-2024/) | `midterm-*.jpeg` (6), `final-*.jpeg` (1), `makeup-*.jpg` (4), `screenshot.png` | Photographed papers |
 | [2025-2026](2025-2026/) | `final-answered-page-1.jpeg`, `-2.png` | Pages 1-2 of a graded final, *30/12/2025, 115 minutes*. Page 1 "Mario's Chick Rescue Detours" (DP), page 2 "Company Hiring Split" (DP + greedy). The name on the paper is obscured in the photograph |
+| [2026-2027](2026-2027/) | `sample-midterm.pdf`, `sample-midterm-form-a.pdf` | Instructor's two sample midterms, released 28/10/2026 as a warm-up, not a guide to difficulty or coverage ([post](../resources/2026-2027-fall/Algo_Sample_Midterm.md)). Also: [released midterm forms A–D with study solutions](2026-2027/cancelled-midterm/README.md). The first sample: local minimum, missing integer, InsertionSort on a reversed block, loop complexities. Form A: MergeSort/InsertionSort, recurrences, Select, QuickSort, RadixSort, lower bounds |
 | [undated](undated/) | `final-transcribed.md` | A five-question final transcribed to Markdown with LaTeX. Its original filename hinted at 2024 but that is not proof |
 
 Answered papers are one student's attempt, not an official solution key. Read them
@@ -20,14 +21,30 @@ that way.
 
 ## Midterm
 
-In the CS161 order the midterm comes after [lecture 10](../lectures/10-strongly-connected-components.md)
-and covers lectures 1-10. Weight: 15% in Fall 2026-2027 (25% in Fall 2025).
+Fall 2026-2027: the online midterm announced for 30 October was **cancelled for
+all students** after server and connection issues. A new **paper exam**, with the
+same scope and a similar question format, will be held; **date, time and rooms
+have not yet been announced**. [Cancellation announcements](../resources/2026-2027-fall/Algo_Midterm_Cancellation.md).
+Weight: 15% (25% in Fall 2025).
+
+The latest scope announcement is **Lectures 1–7**, related HW1–HW4 questions,
+prerequisite quiz, S0.5, S1–S4 and S5.5 ([28 October study guide](../resources/2026-2027-fall/Algo_Midterm_Study_Guide.md)).
+The earlier HW1–HW3 post is a preparation baseline, not the final scope limit.
+
+The **[past midterm forms A–D](2026-2027/cancelled-midterm/README.md)**
+and the two sample exams are available for practice. Use the
+[worked study solutions and paper-exam plan](2026-2027/cancelled-midterm/solutions.md)
+or the [interactive lab review](https://akdenizos.org/lab/cse-301/midterm-review.html).
+These solutions are a student study resource, not an official answer key.
 
 - Scope in Fall 2025: weeks 1-6 — asymptotics, recurrences, divide and conquer, quicksort, selection.
 - Fall 2025 had no lecture in week 7 (Cumhuriyet Bayramı). Catch up. This is the buffer week before the midterm.
 
 ### Preparation
-- [ ] Rework everything from the lectures before the midterm
+- [ ] Follow the [lab topic order](https://akdenizos.org/lab/cse-301/): learn each idea, work a small example and try the embedded past question
+- [ ] Work through Lectures 1–7 and the related HW1–HW4 / section exercises
+- [ ] Practice recursion trees without Master theorem, in-place QuickSelect, merge-based pair counting and strong induction
+- [ ] Solve an A–D form on paper, then check the study solutions
 - [ ] Start on the past midterms below
 - [ ] See [prep/](prep/) and the past papers below
 
