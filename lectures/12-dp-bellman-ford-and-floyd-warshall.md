@@ -26,11 +26,13 @@
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture12-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture12-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/Lecture12.pdf)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture12_dp.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture12_dp.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/dp1.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/dp1.pdf)
+Downloaded copies in [`resources/cs161/lecture-12/`](../resources/cs161/lecture-12/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-12/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-12/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-12/slides.pdf)
+- Python notebook: [folder](../resources/cs161/lecture-12/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-12/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-12/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Implement rod cutting three ways: naive, memoized, tabulated; time all three

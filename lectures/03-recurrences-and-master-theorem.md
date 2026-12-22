@@ -22,13 +22,17 @@
 - [CLRS — Ch. 4.4 (recursion tree)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=109)
 - [CLRS — Ch. 4.5 (master method)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=114)
 - *Algorithms Illuminated* Part I — 4
+- [Class prep — wrapping up lecture 2, starting lecture 3](../resources/2026-2027-fall/Algo_Class_Prep.pdf) (Fall 2026-2027: what to do before class, understanding-check questions for lectures 1-3, SlowSort practice)
+- [Class prep — lectures 3 and 4](../resources/2026-2027-fall/Algo_L3_L4_Class_Prep.pdf) (Fall 2026-2027: what to do before class, understanding-check questions on the substitution method and on Select / median of medians)
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture3-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture3-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture3-slides.pdf) [PowerPoint](https://stanford-cs161.github.io/winter2026/assets/files/lecture3-slides.pptx)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/recurrence.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/recurrence.pdf)
+Downloaded copies in [`resources/cs161/lecture-03/`](../resources/cs161/lecture-03/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-03/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-03/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-03/slides.pdf) · [PowerPoint](../resources/cs161/lecture-03/slides.pptx)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-03/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-03/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Solve 10 recurrences, at least 3 falling in a master-theorem gap

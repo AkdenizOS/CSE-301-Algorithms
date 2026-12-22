@@ -21,11 +21,13 @@
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture8-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture8-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/Lecture8.pdf)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture8_hashing.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture8_hashing.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/hashing.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/hashing.pdf)
+Downloaded copies in [`resources/cs161/lecture-08/`](../resources/cs161/lecture-08/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-08/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-08/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-08/slides.pdf)
+- Python notebook: [folder](../resources/cs161/lecture-08/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-08/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-08/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Show an adversarial input for `h(x) = x mod m`

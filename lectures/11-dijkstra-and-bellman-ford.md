@@ -20,11 +20,13 @@
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture11-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture11-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture11-slides.pdf)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture11_dijkstra.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture11_dijkstra.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/dijkstra.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/dijkstra.pdf)
+Downloaded copies in [`resources/cs161/lecture-11/`](../resources/cs161/lecture-11/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-11/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-11/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-11/slides.pdf)
+- Python notebook: [folder](../resources/cs161/lecture-11/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-11/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-11/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Find a graph where Dijkstra fails with negative edges

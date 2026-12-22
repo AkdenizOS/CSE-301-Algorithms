@@ -30,11 +30,13 @@
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture9-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture9-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/Lecture9.pdf)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture9_graphs.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture9_graphs.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/bfsdfs.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/bfsdfs.pdf)
+Downloaded copies in [`resources/cs161/lecture-09/`](../resources/cs161/lecture-09/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-09/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-09/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-09/slides.pdf)
+- Python notebook: [folder](../resources/cs161/lecture-09/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-09/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-09/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Implement BFS with both representations

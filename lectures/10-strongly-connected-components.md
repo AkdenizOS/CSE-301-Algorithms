@@ -20,11 +20,13 @@
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture10-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture10-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture10-slides.pdf) [PowerPoint](https://stanford-cs161.github.io/winter2026/assets/files/lecture10-slides.pptx)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture10_scc.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture10_scc.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/scc.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/scc.pdf)
+Downloaded copies in [`resources/cs161/lecture-10/`](../resources/cs161/lecture-10/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-10/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-10/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-10/slides.pdf) · [PowerPoint](../resources/cs161/lecture-10/slides.pptx)
+- Python notebook: [folder](../resources/cs161/lecture-10/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-10/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-10/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Implement Kosaraju's SCC algorithm

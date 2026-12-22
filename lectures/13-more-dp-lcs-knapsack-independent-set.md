@@ -24,9 +24,11 @@
 
 ## CS161 resources
 
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture13-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/Lecture13.pdf)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/dp2.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/dp2.pdf)
+Downloaded copies in [`resources/cs161/lecture-13/`](../resources/cs161/lecture-13/).
+
+- Lecture notes: [PDF](../resources/cs161/lecture-13/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-13/slides.pdf)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-13/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-13/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Implement LCS with backtracking

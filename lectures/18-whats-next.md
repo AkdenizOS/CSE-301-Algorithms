@@ -9,7 +9,9 @@
 
 ## CS161 resources
 
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/Lecture18.pdf)
+Downloaded copies in [`resources/cs161/lecture-18/`](../resources/cs161/lecture-18/).
+
+- Slides: [PDF](../resources/cs161/lecture-18/slides.pdf)
 
 ## Practice
 - [ ] Review the whole course before the final

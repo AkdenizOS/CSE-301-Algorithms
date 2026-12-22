@@ -21,15 +21,18 @@
 - [CLRS — Ch. 8.1 (lower bounds for sorting)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=212)
 - [CLRS — Ch. 8.2 (counting sort)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=215)
 - *Algorithms Illuminated* Part I — 5.6
-- [Avrim Blum's notes on sorting lower bounds](http://www.cs.cmu.edu/~avrim/451f11/lectures/lect0913.pdf)
+- [Avrim Blum's notes on sorting lower bounds](../resources/cs161/lecture-06/reading-blum-sorting-lower-bounds.pdf)
+- [Class prep — lectures 5 and 6](../resources/2026-2027-fall/Algo_L5_L6_Class_Prep.md) (Fall 2026-2027: note before the midterm, what to do before class)
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture6-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture6-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture6-slides.pdf) [PowerPoint](https://stanford-cs161.github.io/winter2026/assets/files/lecture6-slides.pptx)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture6_bucketsort.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture6_bucketsort.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/sortingmodels.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/sortingmodels.pdf)
+Downloaded copies in [`resources/cs161/lecture-06/`](../resources/cs161/lecture-06/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-06/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-06/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-06/slides.pdf) · [PowerPoint](../resources/cs161/lecture-06/slides.pptx)
+- Python notebook: [folder](../resources/cs161/lecture-06/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-06/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-06/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Draw the decision tree of insertion sort on 3 elements

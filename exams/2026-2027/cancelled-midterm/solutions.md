@@ -2,8 +2,9 @@
 
 **Öğrenci çalışma çözümleri; resmî cevap anahtarı değildir.** Önce [orijinal formu](README.md)
 kâğıtta çöz, sonra bu dosyayla karşılaştır. Soru numaraları her formun kendi
-numaralarıdır. Yeni sınav kâğıtta, aynı kapsam ve benzer formatta; tarih/saat/yer
-henüz açıklanmadı. [Duyurular](../../../resources/2026-2027-fall/Algo_Midterm_Cancellation.md).
+numaralarıdır. Yeni sınav kâğıtta, aynı kapsam ve benzer formatta; Cuma 13 Kasım 2026,
+14:30, derslik açıklanmadı. [Duyurular](../../../resources/2026-2027-fall/Algo_Midterm_Cancellation.md),
+[tarih](../../../resources/2026-2027-fall/Algo_Bonus_Quiz_and_Midterm_Schedule.md).
 
 ## Kapsam ve öncelik
 

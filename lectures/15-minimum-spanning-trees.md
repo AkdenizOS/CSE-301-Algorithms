@@ -18,11 +18,13 @@
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture15-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture15-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture15-slides.pdf) [PowerPoint](https://stanford-cs161.github.io/winter2026/assets/files/lecture15-slides.pptx)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture15_mst.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture15_mst.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/mst.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/mst.pdf)
+Downloaded copies in [`resources/cs161/lecture-15/`](../resources/cs161/lecture-15/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-15/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-15/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-15/slides.pdf) · [PowerPoint](../resources/cs161/lecture-15/slides.pptx)
+- Python notebook: [folder](../resources/cs161/lecture-15/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-15/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-15/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Implement Kruskal with union-find and Prim with a heap

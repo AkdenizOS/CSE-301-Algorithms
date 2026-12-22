@@ -15,13 +15,15 @@
 ## Reading
 
 - [Kleinberg & Tardos — 1.1 (stable matching)](../resources/books/kleinberg-tardos-algorithm-design.pdf#page=27)
-- [Lecture notes by Tim Roughgarden](https://timroughgarden.org/f16/l/l2.pdf)
+- [Lecture notes by Tim Roughgarden](../resources/cs161/lecture-17/reading-roughgarden-stable-matching.pdf)
 
 ## CS161 resources
 
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture17-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/Lecture17.pdf)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/stablematching.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/stablematching.pdf)
+Downloaded copies in [`resources/cs161/lecture-17/`](../resources/cs161/lecture-17/).
+
+- Lecture notes: [PDF](../resources/cs161/lecture-17/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-17/slides.pdf)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-17/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-17/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Run Gale-Shapley on a 4×4 instance from both sides and compare

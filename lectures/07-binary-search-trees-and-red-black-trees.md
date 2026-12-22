@@ -23,10 +23,12 @@
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture7-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture7-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture7-slides.pdf) [PowerPoint](https://stanford-cs161.github.io/winter2026/assets/files/lecture7-slides.pptx)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/bst.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/bst.pdf)
+Downloaded copies in [`resources/cs161/lecture-07/`](../resources/cs161/lecture-07/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-07/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-07/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-07/slides.pdf) · [PowerPoint](../resources/cs161/lecture-07/slides.pptx)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-07/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-07/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Insert 10 keys into a BST, then delete a node with two children

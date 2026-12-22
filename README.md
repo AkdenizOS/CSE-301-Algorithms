@@ -113,7 +113,7 @@ is the shared plan and it should reflect reality. Keep `lectures/` and
 | Term | Instructor | What exists |
 |------|-----------|-------------|
 | Fall 2025-2026 | Hüseyin Gökhan Akçay | [resources/2025-2026-fall/](resources/2025-2026-fall/): syllabus, 12 lecture slide decks plus `dp_examples.pdf` (`excluded-from-2025-final/` holds lecture08 and lecture09, dropped from the final's scope), lab questions for 4 groups plus pre-lab exercises, biweekly contest, standalone exercises. Outline and grading in [course-info.md](course-info.md#fall-2025-2026-as-taught). Graded final pages in [exams/2025-2026/](exams/2025-2026/). Efe's contest assignment with Burak Yalçın in [assignments/2025-2026-fall-efe-kurucay/](assignments/2025-2026-fall-efe-kurucay/). |
-| Fall 2026-2027 | TBD — fill in during week 1 | Schedule TBD · Paper midterm date/time/rooms TBD · [exam preparation](exams/2026-2027/cancelled-midterm/solutions.md) · Final TBD. Student guide in [resources/2026-2027-fall/](resources/2026-2027-fall/). Efe — notes in every week file. Exam papers from this term go in `exams/2026-2027/`. |
+| Fall 2026-2027 | Hüseyin Gökhan Akçay · TA Ömer Kuru | Lectures at 09:30 · [labs](#labs-fall-2026-2027) on Mondays in four groups · Paper midterm date/time/rooms TBD · [exam preparation](exams/2026-2027/cancelled-midterm/solutions.md) · Final TBD. Student guide and class-prep sheets in [resources/2026-2027-fall/](resources/2026-2027-fall/). Efe — notes in every week file. Exam papers from this term go in `exams/2026-2027/`. |
 | undated | unknown | Student submissions, reference homeworks, an analysis assignment and 2023 scans in [assignments/undated-unattributed/](assignments/undated-unattributed/) — see [assignments/README.md](assignments/README.md). One student's week 1 notes are in [lectures/02](lectures/02-asymptotics-and-mergesort.md#notes--unknown-student-undated). Undated exam paper in [exams/undated/](exams/undated/). |
 
 
@@ -142,6 +142,33 @@ From the instructor's [student guide](resources/2026-2027-fall/Algorithms_Studen
   [Stanford CS161, Winter 2026](https://stanford-cs161.github.io/winter2026/lectures/):
   pre-lecture exercise, notes and slides, Python notebook, concept checks, readings
   (CLRS, *Algorithms Illuminated*), recording.
+
+### Labs (Fall 2026-2027)
+
+From the TA's Teams announcements.
+
+- Lab material and a sample lab are on <https://cse.lms.akdeniz.edu.tr>; accounts are
+  created by the TA. Read the relevant material at least once before each session.
+- Four groups; each group attends four graded sessions on Mondays.
+- A session is 75 minutes: 5 multiple-choice questions (1 easy, 2 medium, 2 difficult,
+  drawn from a pool of 160) for 30 points, and 1 practical programming question (drawn
+  from 16 laboratory exercises) for 70 points.
+- The first session covers Insertion Sort and Merge Sort, studied from both the system's
+  material and the resource the instructor uses in lectures.
+
+| Monday | 09:15–10:30 | 10:40–12:10 |
+|--------|-------------|-------------|
+| Oct 5 | Group 1 | Group 2 |
+| Oct 12 | Group 3 | Group 4 |
+| Oct 19 | Group 2 | Group 1 |
+| Oct 26, Nov 2 | possible midterm weeks — no lab | |
+| Nov 9 | Group 4 | Group 3 |
+| Nov 16 | Group 1 | Group 2 |
+| Nov 23 | Group 3 | Group 4 |
+| Nov 30 | Group 2 | Group 1 |
+| Dec 7 | Group 4 | Group 3 |
+
+If the midterm dates change, the lab schedule is adjusted accordingly.
 
 Fall 2025-2026 used Lab 25% · Assignment 10% · Midterm 25% · Final 40% — see
 [course-info.md](course-info.md#fall-2025-2026-as-taught).

@@ -3,7 +3,7 @@
 30 Ekim 2026 için duyurulan online vize, sunucu ve bağlantı sorunları nedeniyle
 **tüm öğrenciler için iptal edildi**. Öğretim elemanının paylaşılan açıklamasına göre
 yeniden sınav **kâğıt üzerinde**, aynı kapsamda ve benzer soru formatında yapılacak.
-**Yeni tarih, saat ve derslikler henüz açıklanmadı.**
+**Yeni sınav: Cuma 13 Kasım 2026, 14:30, kâğıt üzerinde** ([duyuru](../../../resources/2026-2027-fall/Algo_Bonus_Quiz_and_Midterm_Schedule.md)). Derslik ve süre açıklanmadı.
 
 Bu klasördeki dört form, iptal edilen sınavın sonradan paylaşılan sorularıdır;
 28 Ekim'de yayımlanan iki sample midterm ile karıştırılmamalıdır.

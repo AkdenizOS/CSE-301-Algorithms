@@ -19,14 +19,17 @@
 
 - [CLRS — Ch. 9 (medians and order statistics)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=234)
 - *Algorithms Illuminated* Part I — 6
+- [Class prep — lectures 3 and 4](../resources/2026-2027-fall/Algo_L3_L4_Class_Prep.pdf) (Fall 2026-2027: what to do before class, understanding-check questions on the substitution method and on Select / median of medians)
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture4-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture4-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture4-slides.pdf) [PowerPoint](https://stanford-cs161.github.io/winter2026/assets/files/lecture4-slides.pptx)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture4_select.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture4_select.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/select.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/select.pdf)
+Downloaded copies in [`resources/cs161/lecture-04/`](../resources/cs161/lecture-04/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-04/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-04/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-04/slides.pdf) · [PowerPoint](../resources/cs161/lecture-04/slides.pptx)
+- Python notebook: [folder](../resources/cs161/lecture-04/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-04/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-04/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Implement both selection algorithms and compare

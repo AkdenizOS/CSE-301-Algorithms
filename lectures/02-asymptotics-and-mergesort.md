@@ -28,17 +28,20 @@
 - [CLRS — Ch. 3 (growth of functions)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=64)
 - [CLRS — Ch. 4.1-4.2 (maximum subarray, Strassen)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=86)
 - *Algorithms Illuminated* Part I — 1.4, 1.5, 1.6, 2
+- [Class prep — wrapping up lecture 2, starting lecture 3](../resources/2026-2027-fall/Algo_Class_Prep.pdf) (Fall 2026-2027: what to do before class, understanding-check questions for lectures 1-3, SlowSort practice)
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture2-pre.pdf)
-- Pre-lecture Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture2_pre.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture2_pre.zip)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture2-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/Lecture2.pdf)
-- Proof that InsertionSort is Correct: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/CS161Lecture02_handout.pdf)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture2_sorting.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture2_sorting.zip)
-- Concept check questions on asymptotics: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/asymptotics.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/asymptotics.pdf)
-- Concept check questions on sorting: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/sorting.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/sorting.pdf)
+Downloaded copies in [`resources/cs161/lecture-02/`](../resources/cs161/lecture-02/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-02/pre-lecture.pdf)
+- Pre-lecture Python notebook: [folder](../resources/cs161/lecture-02/pre-lecture-notebook/)
+- Lecture notes: [PDF](../resources/cs161/lecture-02/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-02/slides.pdf)
+- Proof that InsertionSort is Correct: [PDF](../resources/cs161/lecture-02/proof-that-insertionsort-is-correct.pdf)
+- Python notebook: [folder](../resources/cs161/lecture-02/notebook/)
+- Concept check questions on asymptotics: [Interactive SVG](../resources/cs161/lecture-02/concept-check-asymptotics.svg) · [Solved PDF](../resources/cs161/lecture-02/concept-check-asymptotics-solved.pdf)
+- Concept check questions on sorting: [Interactive SVG](../resources/cs161/lecture-02/concept-check-sorting.svg) · [Solved PDF](../resources/cs161/lecture-02/concept-check-sorting-solved.pdf)
 
 ## Practice
 - [ ] Prove insertion sort correct with a loop invariant

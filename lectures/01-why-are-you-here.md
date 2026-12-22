@@ -20,10 +20,12 @@
 
 ## CS161 resources
 
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture1-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/Lecture1.pdf)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture1_karatsuba.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture1_karatsuba.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/multiplication.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/multiplication.pdf)
+Downloaded copies in [`resources/cs161/lecture-01/`](../resources/cs161/lecture-01/).
+
+- Lecture notes: [PDF](../resources/cs161/lecture-01/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-01/slides.pdf)
+- Python notebook: [folder](../resources/cs161/lecture-01/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-01/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-01/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Multiply two 4-digit numbers with Karatsuba by hand

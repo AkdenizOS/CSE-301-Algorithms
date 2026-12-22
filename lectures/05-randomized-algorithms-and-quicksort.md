@@ -28,14 +28,17 @@
 - [CLRS — Ch. 5.1-5.3 (probabilistic analysis, indicator variables)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=135)
 - [CLRS — Ch. 7 (quicksort, incl. 7.4 analysis)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=191)
 - *Algorithms Illuminated* Part I — 5
+- [Class prep — lectures 5 and 6](../resources/2026-2027-fall/Algo_L5_L6_Class_Prep.md) (Fall 2026-2027: note before the midterm, what to do before class)
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture5-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture5-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture5-slides.pdf) [PowerPoint](https://stanford-cs161.github.io/winter2026/assets/files/lecture5-slides.pptx)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture5_quicksort.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture5_quicksort.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/random.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/random.pdf)
+Downloaded copies in [`resources/cs161/lecture-05/`](../resources/cs161/lecture-05/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-05/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-05/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-05/slides.pdf) · [PowerPoint](../resources/cs161/lecture-05/slides.pptx)
+- Python notebook: [folder](../resources/cs161/lecture-05/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-05/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-05/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Implement both partition schemes; find an input that makes each degenerate

@@ -54,6 +54,7 @@ Ch11 274 · Ch12 307 · Ch13 329 · Ch23 645 · Ch24 664 · Ch25 705 · Ch26 729
 | [`resources/Recitation-Practice.pdf`](resources/Recitation-Practice.pdf) | Recitation practice |
 | [`resources/bilkent-intro.pdf`](resources/bilkent-intro.pdf) | Reference slide deck |
 | [`resources/algorithm-dynamic-programming-and-amortized.html`](resources/algorithm-dynamic-programming-and-amortized.html) | Saved bookmarks on dynamic programming and amortized analysis |
+| [`resources/cs161/`](resources/cs161/) | Stanford CS161 Winter 2026 material, one folder per lecture: pre-lecture exercise, notes, slides, notebooks, concept checks, extra readings |
 | [`resources/2025-2026-fall/`](resources/2025-2026-fall/) | What the instructor issued in Fall 2025-2026: syllabus, slides, labs, biweekly contest, exercises |
 | [`resources/2026-2027-fall/`](resources/2026-2027-fall/) | Fall 2026-2027 student guide |
 | [`exercises/algorithm-analysis/`](exercises/algorithm-analysis/) | Named problems with Java solutions and write-ups (Bank Office, Hungarian Folk Dance, Missing Patient, Phone Operator, Optimal BST) |

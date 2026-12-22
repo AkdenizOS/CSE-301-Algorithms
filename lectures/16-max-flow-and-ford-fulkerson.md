@@ -17,14 +17,16 @@
 ## Reading
 
 - [CLRS — Ch. 26.1-26.3 (flow networks, Ford-Fulkerson, bipartite matching)](../resources/books/clrs-introduction-to-algorithms-3e.pdf#page=730)
-- [Alexander Schrijver — On the history of the transportation and maximum flow problems](https://homepages.cwi.nl/~lex/files/histtrpclean.pdf)
+- [Alexander Schrijver — On the history of the transportation and maximum flow problems](../resources/cs161/lecture-16/reading-schrijver-max-flow-history.pdf)
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture16-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture16-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture16-slides.pdf) [PowerPoint](https://stanford-cs161.github.io/winter2026/assets/files/lecture16-slides.pptx)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/maxflow.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/maxflow.pdf)
+Downloaded copies in [`resources/cs161/lecture-16/`](../resources/cs161/lecture-16/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-16/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-16/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-16/slides.pdf) · [PowerPoint](../resources/cs161/lecture-16/slides.pptx)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-16/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-16/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Run Ford-Fulkerson by hand on a 6-vertex network and find the min cut

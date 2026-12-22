@@ -24,5 +24,6 @@ The rescheduled exam will cover the same content in a similar question format, a
 - [Released forms A–D from the cancelled examination](../../exams/2026-2027/cancelled-midterm/README.md).
 - [Study solutions and paper-exam practice plan](../../exams/2026-2027/cancelled-midterm/solutions.md).
 
-The resit date, time, rooms, duration and any new Skip policy remain unannounced
-in the supplied material. Similar format does not promise identical questions.
+The resit is on Friday 13 November 2026 at 14:30, on paper
+([schedule post](Algo_Bonus_Quiz_and_Midterm_Schedule.md)). Rooms, duration and
+any new Skip policy remain unannounced. Similar format does not promise identical questions.

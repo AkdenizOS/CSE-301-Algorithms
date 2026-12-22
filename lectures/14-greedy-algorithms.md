@@ -23,11 +23,13 @@
 
 ## CS161 resources
 
-- Pre-lecture exercise: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture14-pre.pdf)
-- Lecture notes: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/lecture14-notes.pdf)
-- Slides: [PDF](https://stanford-cs161.github.io/winter2026/assets/files/Lecture14.pdf)
-- Python notebook: [Colab](http://colab.research.google.com/github/stanford-cs161/winter2025-extra/blob/colab/lecture14_greedy.ipynb) [Zip](https://stanford-cs161.github.io/winter2025-extra/lecture14_greedy.zip)
-- Concept check questions: [Interactive SVG](https://stanford-cs161.github.io/winter2025-bank/greedy.svg) [Solved PDF](https://stanford-cs161.github.io/winter2025-bank/greedy.pdf)
+Downloaded copies in [`resources/cs161/lecture-14/`](../resources/cs161/lecture-14/).
+
+- Pre-lecture exercise: [PDF](../resources/cs161/lecture-14/pre-lecture.pdf)
+- Lecture notes: [PDF](../resources/cs161/lecture-14/notes.pdf)
+- Slides: [PDF](../resources/cs161/lecture-14/slides.pdf)
+- Python notebook: [folder](../resources/cs161/lecture-14/notebook/)
+- Concept check questions: [Interactive SVG](../resources/cs161/lecture-14/concept-check.svg) · [Solved PDF](../resources/cs161/lecture-14/concept-check-solved.pdf)
 
 ## Practice
 - [ ] Prove activity selection's greedy choice with an exchange argument
