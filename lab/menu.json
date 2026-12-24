@@ -1,0 +1,449 @@
+{
+ "lead": "Algoritmaları küçük örneklerle adım adım çöz, sonra çıkmış sınavlarla pratik yap.",
+ "start": {
+  "title": "İlk dersten başla",
+  "page": "?konu=asymptotics"
+ },
+ "parts": [
+  {
+   "title": "Temeller",
+   "note": "Asymptotic analysis, InsertionSort ve MergeSort",
+   "items": [
+    {
+     "slug": "asymptotics",
+     "title": "Asymptotic analysis ve loop analizi",
+     "lecture": "L1–2",
+     "min": 45,
+     "desc": "O, Ω, Θ tanımları, c ve n₀ ile proof, fonksiyonları büyüme hızına göre sıralama, loop'ların running time'ı.",
+     "tags": [
+      "Her vizede",
+      "HW1"
+     ]
+    },
+    {
+     "slug": "insertion-merge",
+     "title": "InsertionSort ve MergeSort",
+     "lecture": "L2",
+     "min": 55,
+     "desc": "Loop invariant ile correctness, özel input'larda running time, inversion sayısı, MergeSort'un recursion tree'si.",
+     "tags": [
+      "Sınav kalıbı",
+      "Özel girdi"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Recurrence",
+   "note": "Recursion tree, Master theorem ve substitution",
+   "items": [
+    {
+     "slug": "recurrences",
+     "title": "Recursion tree ve Master theorem",
+     "lecture": "L3",
+     "min": 50,
+     "desc": "Level tablosu, Master theorem'in üç case'i, uygulanamadığı yerler, change of variables ve T(n−1) tipleri.",
+     "tags": [
+      "Her vizede",
+      "HW2"
+     ]
+    },
+    {
+     "slug": "substitution",
+     "title": "Substitution method",
+     "lecture": "L3–4",
+     "min": 55,
+     "desc": "Guess et, induction ile kanıtla: sabit c tuzağı, daha güçlü inductive hypothesis, T(n/5)+T(7n/10)+n.",
+     "tags": [
+      "Sınav kalıbı"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Divide and conquer",
+   "note": "Median of medians ve Karatsuba",
+   "items": [
+    {
+     "slug": "select",
+     "title": "Select ve median of medians",
+     "lecture": "L4",
+     "min": 50,
+     "desc": "k-th smallest'ı O(n)'de bulmak: partition, üç case, 3n/10 lemma'sı, group'lar neden 5'li.",
+     "tags": [
+      "HW3"
+     ]
+    },
+    {
+     "slug": "dc-design",
+     "title": "Divide and conquer tasarımı ve Karatsuba",
+     "lecture": "L1 + sınav",
+     "min": 54,
+     "desc": "Karatsuba fikri ve sınavdaki algorithm design soruları: binary search varyantları, partition ile daraltma, Select ile ikiye bölme.",
+     "tags": [
+      "Sınav kalıbı",
+      "Tasarım"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Randomization",
+   "note": "QuickSort, sorting lower bound ve linear sorting",
+   "items": [
+    {
+     "slug": "quicksort",
+     "title": "Randomized algorithms ve QuickSort",
+     "lecture": "L5",
+     "min": 55,
+     "desc": "Las Vegas ve Monte Carlo, partition'ı elle trace etmek, expected comparison sayısı, eşit elemanlar.",
+     "tags": [
+      "Sınav kalıbı",
+      "HW3"
+     ]
+    },
+    {
+     "slug": "linear-sorting",
+     "title": "Sorting lower bound, CountingSort ve RadixSort",
+     "lecture": "L6",
+     "min": 55,
+     "desc": "Decision tree ile Ω(n log n), stable sorting, RadixSort'ta base seçimi.",
+     "tags": [
+      "Yeni konu"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Data structures",
+   "note": "Heap, BST ve red-black tree",
+   "items": [
+    {
+     "slug": "heaps",
+     "title": "Heap",
+     "lecture": "L7",
+     "min": 35,
+     "desc": "Complete binary tree, heap property, O(log n) insert ve extract-min, array representation, HeapSort.",
+     "tags": [
+      "L7 notları §2"
+     ]
+    },
+    {
+     "slug": "bst-red-black",
+     "title": "BST ve red-black tree",
+     "lecture": "L7",
+     "min": 55,
+     "desc": "BST operation'ları ve height'ın önemi, red-black tree kuralları, height'ın O(log n) olduğunun proof'u.",
+     "tags": [
+      "HW4"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Bonus quiz",
+   "note": "Hashing, BFS ve DFS",
+   "items": [
+    {
+     "slug": "hashing",
+     "title": "Hashing ve universal hash families",
+     "lecture": "L8",
+     "min": 48,
+     "desc": "Chaining, collision, load factor, expected O(1), adversarial input ve universal hashing.",
+     "tags": [
+      "Bonus quiz",
+      "10 puana kadar"
+     ]
+    },
+    {
+     "slug": "graphs-bfs-dfs",
+     "title": "Graphs, BFS ve DFS",
+     "lecture": "L9",
+     "min": 58,
+     "desc": "Graph representation, DFS times ve topological sort, BFS levels, shortest path ve bipartite test.",
+     "tags": [
+      "Bonus quiz",
+      "Kâğıt üzerinde"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Graf algoritmaları",
+   "note": "SCC, Dijkstra ve Bellman–Ford",
+   "items": [
+    {
+     "slug": "strongly-connected-components",
+     "title": "Güçlü bağlı bileşenler (SCC)",
+     "lecture": "L10",
+     "min": 39,
+     "desc": "Bir düğüme gidip geri dönebilir misin? İki DFS turuyla bileşenleri bul ve her bileşeni tek düğüme indir."
+    },
+    {
+     "slug": "dijkstra-bellman-ford",
+     "title": "Dijkstra ve Bellman–Ford",
+     "lecture": "L11",
+     "min": 45,
+     "desc": "Kenar ağırlıkları değişince en kısa yolu nasıl bulursun? İki yöntemi aynı graf üzerinde izle."
+    }
+   ]
+  },
+  {
+   "title": "Dinamik programlama ve greedy",
+   "note": "En kısa yollar, LCS, Knapsack ve greedy",
+   "items": [
+    {
+     "slug": "dp-bellman-ford-floyd-warshall",
+     "title": "Dinamik programlama ile en kısa yollar",
+     "lecture": "L12",
+     "min": 37,
+     "desc": "Bellman–Ford’da kenar sayısını, Floyd–Warshall’da ara düğümleri sınırla. Tablonun nasıl dolduğunu izle."
+    },
+    {
+     "slug": "dynamic-programming",
+     "title": "LCS, Knapsack ve Independent Set",
+     "lecture": "L13",
+     "min": 35,
+     "desc": "Her tablo hücresinin neyi tuttuğunu tanımla. Alt problemlerden sonucu ve seçilen öğeleri çıkar."
+    },
+    {
+     "slug": "greedy-algorithms",
+     "title": "Greedy algoritmalar",
+     "lecture": "L14",
+     "min": 43,
+     "desc": "Bir seçimin güvenli olduğunu nasıl gösterirsin? Zamanlama ve Huffman örneklerinde kararları izle."
+    }
+   ]
+  },
+  {
+   "title": "Ağaçlar, akış ve eşleşme",
+   "note": "MST, max-flow ve Gale–Shapley",
+   "items": [
+    {
+     "slug": "minimum-spanning-trees",
+     "title": "Minimum maliyetli kapsayan ağaç (MST)",
+     "lecture": "L15",
+     "min": 38,
+     "desc": "Tüm düğümleri en düşük maliyetle bağla. Prim ve Kruskal’ın hangi kenarı seçtiğini izle."
+    },
+    {
+     "slug": "max-flow",
+     "title": "Maksimum akış ve Ford–Fulkerson",
+     "lecture": "L16",
+     "min": 37,
+     "desc": "Kalan kapasiteyi hesapla, artıran bir yol bul ve bir kesitle sonucun en büyük olduğunu göster."
+    },
+    {
+     "slug": "stable-matching",
+     "title": "Kararlı eşleşme ve Gale–Shapley",
+     "lecture": "L17",
+     "min": 37,
+     "desc": "Teklifleri sırayla izle. İki kişinin eşleşmeyi bozmak isteyip istemediğini kontrol et."
+    }
+   ]
+  },
+  {
+   "title": "Finale hazırlık",
+   "note": "Final çalışma provası",
+   "items": [
+    {
+     "slug": "final-review",
+     "title": "Final çalışma provası",
+     "lecture": "L18 · Tekrar",
+     "min": 33,
+     "desc": "Problemden yönteme git. Çıkmış çubuk kesme ve heap sorularını çöz, cevabını adım adım kontrol et."
+    }
+   ]
+  },
+  {
+   "title": "Özet",
+   "note": "Vize provası ve adım adım sorting",
+   "items": [
+    {
+     "slug": "midterm-review",
+     "title": "Vize provası · çıkmış A–D formları",
+     "lecture": "L1–7 · Form A–D",
+     "min": 65,
+     "desc": "Dört çıkmış form: gerekçeli cevaplar, recursion tree, QuickSelect izi, merge ile çift sayma ve strong induction.",
+     "tags": [
+      "Vize",
+      "Çıkan A–D",
+      "Kâğıtta çöz"
+     ]
+    },
+    {
+     "slug": "sorting-trace",
+     "title": "Sorting adım adım",
+     "lecture": "L2–L7",
+     "min": 20,
+     "desc": "7 sorting algoritması aynı array üzerinde satır satır: Insertion, Merge, Quick, Heap, Counting, Radix, Bucket.",
+     "tags": [
+      "Tekrar"
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Ders notları",
+   "note": "CS161 derslerinin hedefleri, kavramları ve okuma listesi (İngilizce)",
+   "items": [
+    {
+     "title": "1 · Why Are You Here? — Karatsuba Multiplication",
+     "file": "lectures/01-why-are-you-here.md"
+    },
+    {
+     "title": "2 · Asymptotics, Worst-Case Analysis, and MergeSort",
+     "file": "lectures/02-asymptotics-and-mergesort.md"
+    },
+    {
+     "title": "3 · Solving Recurrences and the Master Theorem",
+     "file": "lectures/03-recurrences-and-master-theorem.md"
+    },
+    {
+     "title": "4 · Median and Selection",
+     "file": "lectures/04-median-and-selection.md"
+    },
+    {
+     "title": "5 · Randomized Algorithms and QuickSort",
+     "file": "lectures/05-randomized-algorithms-and-quicksort.md"
+    },
+    {
+     "title": "6 · BucketSort and Lower Bounds for Sorting",
+     "file": "lectures/06-bucketsort-and-sorting-lower-bounds.md"
+    },
+    {
+     "title": "7 · Binary Search Trees and Red-Black Trees",
+     "file": "lectures/07-binary-search-trees-and-red-black-trees.md"
+    },
+    {
+     "title": "8 · Hashing",
+     "file": "lectures/08-hashing.md"
+    },
+    {
+     "title": "9 · Graphs, BFS and DFS",
+     "file": "lectures/09-graphs-bfs-and-dfs.md"
+    },
+    {
+     "title": "10 · Strongly Connected Components",
+     "file": "lectures/10-strongly-connected-components.md"
+    },
+    {
+     "title": "11 · Dijkstra and Bellman-Ford",
+     "file": "lectures/11-dijkstra-and-bellman-ford.md"
+    },
+    {
+     "title": "12 · Dynamic Programming: Bellman-Ford and Floyd-Warshall",
+     "file": "lectures/12-dp-bellman-ford-and-floyd-warshall.md"
+    },
+    {
+     "title": "13 · More Dynamic Programming: LCS, Knapsack, Independent Set",
+     "file": "lectures/13-more-dp-lcs-knapsack-independent-set.md"
+    },
+    {
+     "title": "14 · Greedy Algorithms",
+     "file": "lectures/14-greedy-algorithms.md"
+    },
+    {
+     "title": "15 · Minimum Spanning Trees",
+     "file": "lectures/15-minimum-spanning-trees.md"
+    },
+    {
+     "title": "16 · Max-Flow and the Ford-Fulkerson Algorithm",
+     "file": "lectures/16-max-flow-and-ford-fulkerson.md"
+    },
+    {
+     "title": "17 · Stable Matchings and Gale-Shapley",
+     "file": "lectures/17-stable-matchings-and-gale-shapley.md"
+    },
+    {
+     "title": "18 · What's Next?",
+     "file": "lectures/18-whats-next.md"
+    }
+   ]
+  },
+  {
+   "title": "Final soruları",
+   "note": "2026–2027 finali, geçen yılın finali ve deneme finalleri",
+   "items": [
+    {
+     "title": "Final 2026–2027",
+     "file": "exams/2026-2027/final.pdf"
+    },
+    {
+     "title": "Final 2026–2027 çözümleri",
+     "file": "exams/2026-2027/final-solutions.pdf"
+    },
+    {
+     "title": "Final 2025–2026",
+     "file": "exams/2025-2026/AlgoFinal2025.pdf"
+    },
+    {
+     "title": "Final 2025–2026 çözümleri",
+     "file": "exams/2026-2027/practice-finals/solutions/AlgoFinal2025-Solutions.pdf"
+    },
+    {
+     "title": "Deneme finali · Classic",
+     "file": "exams/2026-2027/practice-finals/CSE301-Final-Classic.pdf"
+    },
+    {
+     "title": "Deneme finali · Classic çözümleri",
+     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Classic-Solutions.pdf"
+    },
+    {
+     "title": "Deneme finali · Hybrid",
+     "file": "exams/2026-2027/practice-finals/CSE301-Final-Hybrid.pdf"
+    },
+    {
+     "title": "Deneme finali · Hybrid çözümleri",
+     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Hybrid-Solutions.pdf"
+    },
+    {
+     "title": "Deneme finali · Mixed",
+     "file": "exams/2026-2027/practice-finals/CSE301-Final-Mixed.pdf"
+    },
+    {
+     "title": "Deneme finali · Mixed çözümleri",
+     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Mixed-Solutions.pdf"
+    },
+    {
+     "title": "Final 2021–2022",
+     "file": "exams/2021-2022/final.pdf"
+    },
+    {
+     "title": "Final 2020–2021",
+     "file": "exams/2020-2021/final.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Vize soruları",
+   "note": "A–D formları, çözümleri ve hocanın örnek vizeleri",
+   "items": [
+    {
+     "title": "A–D formları",
+     "file": "exams/2026-2027/cancelled-midterm/README.md"
+    },
+    {
+     "title": "A–D formlarının çözümleri",
+     "file": "exams/2026-2027/cancelled-midterm/solutions.md"
+    },
+    {
+     "title": "Örnek vize",
+     "file": "exams/2026-2027/sample-midterm.pdf"
+    },
+    {
+     "title": "Örnek vize, A formu",
+     "file": "exams/2026-2027/sample-midterm-form-a.pdf"
+    },
+    {
+     "title": "Vize 2020–2021",
+     "file": "exams/2020-2021/midterm.pdf"
+    },
+    {
+     "title": "Sınav seti 2019–2020",
+     "file": "exams/2019-2020/exams-2019.pdf"
+    }
+   ]
+  }
+ ]
+}
