@@ -65,7 +65,7 @@ These solutions are a student study resource, not an official answer key.
 | [`prep/`](prep/) | Compiled analyses and exam-preparation notes written by previous students: transcribed lectures and papers (`10-11.md`, `bk.md`, `ex.md`, `but.md`, `mu.md`, `final.md`, `analysproof.md`), the final's question structure (`algorithm-Final.txt`), and Bütwork answers (`butwork-README.md`) |
 | [`../resources/bilkent/`](../resources/bilkent/) | Bilkent CS473 exams — harder than this course, good stretch practice |
 
-Each lecture file in [`../lectures/`](../lectures/) lists, under `## From past terms`, the
+[From past terms](../resources/from-past-terms.md) lists, by lecture, the
 exam questions from this folder that match its topic.
 
 ## Adding a paper

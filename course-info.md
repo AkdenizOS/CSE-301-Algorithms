@@ -8,7 +8,7 @@ Resource map, the Fall 2025-2026 outline, the pseudocode convention and a Turkis
 
 | File | Book | Use |
 |------|------|-----|
-| [`clrs-introduction-to-algorithms-3e.pdf`](resources/books/clrs-introduction-to-algorithms-3e.pdf) | CLRS 3rd ed. | **Primary.** Every reading link in `lectures/` points here |
+| [`clrs-introduction-to-algorithms-3e.pdf`](resources/books/clrs-introduction-to-algorithms-3e.pdf) | CLRS 3rd ed. | **Primary.** The page offsets below point here |
 | [`clrs-introduction-to-algorithms-3e-tr.pdf`](resources/books/clrs-introduction-to-algorithms-3e-tr.pdf) | CLRS 3rd ed., Turkish | Same book if the English is slowing you down |
 | [`clrs-introduction-to-algorithms-4e.pdf`](resources/books/clrs-introduction-to-algorithms-4e.pdf) | CLRS 4th ed. | Newer; chapter numbers differ from the course outline |
 | [`clrs-3e-chapters/`](resources/books/clrs-3e-chapters/) | CLRS 3rd ed., split by part | Lighter files when you only need one part |
@@ -122,7 +122,7 @@ Links use the PDF's own bookmarks, so the pages are exact.
 | 14 | DFS, topological sort, SCC | Ch. 22.3-22.5 |
 
 This outline was the shared plan until Fall 2026-2027, when the course moved to the
-Stanford CS161 lecture order in [`lectures/`](lectures/). Week 7 had no lecture
+Stanford CS161 lecture order in the [lab](https://akdenizos.org/lab/cse-301/). Week 7 had no lecture
 (Cumhuriyet Bayramı) and served as the catch-up week before the midterm in week 8.
 
 ## Psudo-code convention

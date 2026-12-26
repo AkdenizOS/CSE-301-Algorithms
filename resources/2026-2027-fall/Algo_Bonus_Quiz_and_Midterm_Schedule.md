@@ -21,7 +21,7 @@ Here are important announcements concerning our upcoming schedule:
 
 | Item | Path |
 |---|---|
-| Quiz: Lecture 8 Hashing | [`../../lectures/08-hashing.md`](../../lectures/08-hashing.md), [`../cs161/lecture-08/`](../cs161/lecture-08/) |
+| Quiz: Lecture 8 Hashing | [lab lesson](https://akdenizos.org/lab/cse-301/?konu=hashing), [`../cs161/lecture-08/`](../cs161/lecture-08/) |
 | Quiz: Lecture 9 Graphs, BFS, DFS | [`../cs161/lecture-09/`](../cs161/lecture-09/) |
 | Midterm scope: Lectures 1–7 | [Study guide](Algo_Midterm_Study_Guide.md) |
 | Cancelled online midterm, forms A–D | [`../../exams/2026-2027/cancelled-midterm/`](../../exams/2026-2027/cancelled-midterm/README.md) |
