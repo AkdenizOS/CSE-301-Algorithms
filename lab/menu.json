@@ -8,6 +8,7 @@
   {
    "title": "Temeller",
    "note": "Asymptotic analysis, InsertionSort ve MergeSort",
+   "exam": "vize",
    "items": [
     {
      "slug": "asymptotics",
@@ -36,6 +37,7 @@
   {
    "title": "Recurrence",
    "note": "Recursion tree, Master theorem ve substitution",
+   "exam": "vize",
    "items": [
     {
      "slug": "recurrences",
@@ -63,6 +65,7 @@
   {
    "title": "Divide and conquer",
    "note": "Median of medians ve Karatsuba",
+   "exam": "vize",
    "items": [
     {
      "slug": "select",
@@ -90,6 +93,7 @@
   {
    "title": "Randomization",
    "note": "QuickSort, sorting lower bound ve linear sorting",
+   "exam": "vize",
    "items": [
     {
      "slug": "quicksort",
@@ -117,6 +121,7 @@
   {
    "title": "Data structures",
    "note": "Heap, BST ve red-black tree",
+   "exam": "vize",
    "items": [
     {
      "slug": "heaps",
@@ -141,8 +146,62 @@
    ]
   },
   {
-   "title": "Bonus quiz",
-   "note": "Hashing, BFS ve DFS",
+   "title": "Vize sınavı",
+   "note": "Vize provası, çıkmış formlar ve örnek vizeler",
+   "exam": "vize",
+   "items": [
+    {
+     "slug": "midterm-review",
+     "title": "Vize provası · çıkmış A–D formları",
+     "lecture": "L1–7 · Form A–D",
+     "min": 65,
+     "desc": "Dört çıkmış form: gerekçeli cevaplar, recursion tree, QuickSelect izi, merge ile çift sayma ve strong induction.",
+     "tags": [
+      "Vize",
+      "Çıkan A–D",
+      "Kâğıtta çöz"
+     ]
+    },
+    {
+     "slug": "sorting-trace",
+     "title": "Sorting adım adım",
+     "lecture": "L2–L7",
+     "min": 20,
+     "desc": "7 sorting algoritması aynı array üzerinde satır satır: Insertion, Merge, Quick, Heap, Counting, Radix, Bucket.",
+     "tags": [
+      "Tekrar"
+     ]
+    },
+    {
+     "title": "A–D formları",
+     "file": "exams/2026-2027/cancelled-midterm/README.md"
+    },
+    {
+     "title": "A–D formlarının çözümleri",
+     "file": "exams/2026-2027/cancelled-midterm/solutions.md"
+    },
+    {
+     "title": "Örnek vize",
+     "file": "exams/2026-2027/sample-midterm.pdf"
+    },
+    {
+     "title": "Örnek vize, A formu",
+     "file": "exams/2026-2027/sample-midterm-form-a.pdf"
+    },
+    {
+     "title": "Vize 2020–2021",
+     "file": "exams/2020-2021/midterm.pdf"
+    },
+    {
+     "title": "Sınav seti 2019–2020",
+     "file": "exams/2019-2020/exams-2019.pdf"
+    }
+   ]
+  },
+  {
+   "title": "Hashing ve graflara giriş",
+   "note": "Hashing, BFS ve DFS; bonus quiz konuları",
+   "exam": "final",
    "items": [
     {
      "slug": "hashing",
@@ -171,6 +230,7 @@
   {
    "title": "Graf algoritmaları",
    "note": "SCC, Dijkstra ve Bellman–Ford",
+   "exam": "final",
    "items": [
     {
      "slug": "strongly-connected-components",
@@ -191,6 +251,7 @@
   {
    "title": "Dinamik programlama ve greedy",
    "note": "En kısa yollar, LCS, Knapsack ve greedy",
+   "exam": "final",
    "items": [
     {
      "slug": "dp-bellman-ford-floyd-warshall",
@@ -218,6 +279,7 @@
   {
    "title": "Ağaçlar, akış ve eşleşme",
    "note": "MST, max-flow ve Gale–Shapley",
+   "exam": "final",
    "items": [
     {
      "slug": "minimum-spanning-trees",
@@ -243,8 +305,9 @@
    ]
   },
   {
-   "title": "Finale hazırlık",
-   "note": "Final çalışma provası",
+   "title": "Final sınavı",
+   "note": "Çalışma provası, çıkmış finaller ve deneme finalleri",
+   "exam": "final",
    "items": [
     {
      "slug": "final-review",
@@ -252,34 +315,54 @@
      "lecture": "L18 · Tekrar",
      "min": 33,
      "desc": "Problemden yönteme git. Çıkmış çubuk kesme ve heap sorularını çöz, cevabını adım adım kontrol et."
-    }
-   ]
-  },
-  {
-   "title": "Özet",
-   "note": "Vize provası ve adım adım sorting",
-   "items": [
-    {
-     "slug": "midterm-review",
-     "title": "Vize provası · çıkmış A–D formları",
-     "lecture": "L1–7 · Form A–D",
-     "min": 65,
-     "desc": "Dört çıkmış form: gerekçeli cevaplar, recursion tree, QuickSelect izi, merge ile çift sayma ve strong induction.",
-     "tags": [
-      "Vize",
-      "Çıkan A–D",
-      "Kâğıtta çöz"
-     ]
     },
     {
-     "slug": "sorting-trace",
-     "title": "Sorting adım adım",
-     "lecture": "L2–L7",
-     "min": 20,
-     "desc": "7 sorting algoritması aynı array üzerinde satır satır: Insertion, Merge, Quick, Heap, Counting, Radix, Bucket.",
-     "tags": [
-      "Tekrar"
-     ]
+     "title": "Final 2026–2027",
+     "file": "exams/2026-2027/final.pdf"
+    },
+    {
+     "title": "Final 2026–2027 çözümleri",
+     "file": "exams/2026-2027/final-solutions.pdf"
+    },
+    {
+     "title": "Final 2025–2026",
+     "file": "exams/2025-2026/AlgoFinal2025.pdf"
+    },
+    {
+     "title": "Final 2025–2026 çözümleri",
+     "file": "exams/2026-2027/practice-finals/solutions/AlgoFinal2025-Solutions.pdf"
+    },
+    {
+     "title": "Deneme finali · Classic",
+     "file": "exams/2026-2027/practice-finals/CSE301-Final-Classic.pdf"
+    },
+    {
+     "title": "Deneme finali · Classic çözümleri",
+     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Classic-Solutions.pdf"
+    },
+    {
+     "title": "Deneme finali · Hybrid",
+     "file": "exams/2026-2027/practice-finals/CSE301-Final-Hybrid.pdf"
+    },
+    {
+     "title": "Deneme finali · Hybrid çözümleri",
+     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Hybrid-Solutions.pdf"
+    },
+    {
+     "title": "Deneme finali · Mixed",
+     "file": "exams/2026-2027/practice-finals/CSE301-Final-Mixed.pdf"
+    },
+    {
+     "title": "Deneme finali · Mixed çözümleri",
+     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Mixed-Solutions.pdf"
+    },
+    {
+     "title": "Final 2021–2022",
+     "file": "exams/2021-2022/final.pdf"
+    },
+    {
+     "title": "Final 2020–2021",
+     "file": "exams/2020-2021/final.pdf"
     }
    ]
   },
@@ -358,90 +441,6 @@
     {
      "title": "18 · What's Next?",
      "file": "lectures/18-whats-next.md"
-    }
-   ]
-  },
-  {
-   "title": "Final soruları",
-   "note": "2026–2027 finali, geçen yılın finali ve deneme finalleri",
-   "items": [
-    {
-     "title": "Final 2026–2027",
-     "file": "exams/2026-2027/final.pdf"
-    },
-    {
-     "title": "Final 2026–2027 çözümleri",
-     "file": "exams/2026-2027/final-solutions.pdf"
-    },
-    {
-     "title": "Final 2025–2026",
-     "file": "exams/2025-2026/AlgoFinal2025.pdf"
-    },
-    {
-     "title": "Final 2025–2026 çözümleri",
-     "file": "exams/2026-2027/practice-finals/solutions/AlgoFinal2025-Solutions.pdf"
-    },
-    {
-     "title": "Deneme finali · Classic",
-     "file": "exams/2026-2027/practice-finals/CSE301-Final-Classic.pdf"
-    },
-    {
-     "title": "Deneme finali · Classic çözümleri",
-     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Classic-Solutions.pdf"
-    },
-    {
-     "title": "Deneme finali · Hybrid",
-     "file": "exams/2026-2027/practice-finals/CSE301-Final-Hybrid.pdf"
-    },
-    {
-     "title": "Deneme finali · Hybrid çözümleri",
-     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Hybrid-Solutions.pdf"
-    },
-    {
-     "title": "Deneme finali · Mixed",
-     "file": "exams/2026-2027/practice-finals/CSE301-Final-Mixed.pdf"
-    },
-    {
-     "title": "Deneme finali · Mixed çözümleri",
-     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Mixed-Solutions.pdf"
-    },
-    {
-     "title": "Final 2021–2022",
-     "file": "exams/2021-2022/final.pdf"
-    },
-    {
-     "title": "Final 2020–2021",
-     "file": "exams/2020-2021/final.pdf"
-    }
-   ]
-  },
-  {
-   "title": "Vize soruları",
-   "note": "A–D formları, çözümleri ve hocanın örnek vizeleri",
-   "items": [
-    {
-     "title": "A–D formları",
-     "file": "exams/2026-2027/cancelled-midterm/README.md"
-    },
-    {
-     "title": "A–D formlarının çözümleri",
-     "file": "exams/2026-2027/cancelled-midterm/solutions.md"
-    },
-    {
-     "title": "Örnek vize",
-     "file": "exams/2026-2027/sample-midterm.pdf"
-    },
-    {
-     "title": "Örnek vize, A formu",
-     "file": "exams/2026-2027/sample-midterm-form-a.pdf"
-    },
-    {
-     "title": "Vize 2020–2021",
-     "file": "exams/2020-2021/midterm.pdf"
-    },
-    {
-     "title": "Sınav seti 2019–2020",
-     "file": "exams/2019-2020/exams-2019.pdf"
     }
    ]
   }
