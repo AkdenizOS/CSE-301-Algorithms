@@ -1,17 +1,26 @@
 {
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/course.schema.json",
+ "version": 2,
+ "code": "CSE 301",
+ "slug": "cse-301",
+ "repo": "CSE-301-Algorithms",
+ "title": "Algorithms",
+ "program": "cse",
+ "year": 3,
  "lead": "Algoritmaları küçük örneklerle adım adım çöz, sonra çıkmış sınavlarla pratik yap.",
  "start": {
   "title": "İlk dersten başla",
   "page": "?konu=asymptotics"
  },
+ "questions": "exams/questions.json",
  "parts": [
   {
    "title": "Temeller",
-   "note": "Asymptotic analysis, InsertionSort ve MergeSort",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "asymptotics",
+     "file": "lessons/asymptotics.html",
      "title": "Asymptotic analysis ve loop analizi",
      "lecture": "L1–2",
      "min": 45,
@@ -22,7 +31,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "insertion-merge",
+     "file": "lessons/insertion-merge.html",
      "title": "InsertionSort ve MergeSort",
      "lecture": "L2",
      "min": 55,
@@ -32,15 +43,17 @@
       "Özel girdi"
      ]
     }
-   ]
+   ],
+   "note": "Asymptotic analysis, InsertionSort ve MergeSort",
+   "exam": "vize"
   },
   {
    "title": "Recurrence",
-   "note": "Recursion tree, Master theorem ve substitution",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "recurrences",
+     "file": "lessons/recurrences.html",
      "title": "Recursion tree ve Master theorem",
      "lecture": "L3",
      "min": 50,
@@ -51,7 +64,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "substitution",
+     "file": "lessons/substitution.html",
      "title": "Substitution method",
      "lecture": "L3–4",
      "min": 55,
@@ -60,15 +75,17 @@
       "Sınav kalıbı"
      ]
     }
-   ]
+   ],
+   "note": "Recursion tree, Master theorem ve substitution",
+   "exam": "vize"
   },
   {
    "title": "Divide and conquer",
-   "note": "Median of medians ve Karatsuba",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "select",
+     "file": "lessons/select.html",
      "title": "Select ve median of medians",
      "lecture": "L4",
      "min": 50,
@@ -78,7 +95,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "dc-design",
+     "file": "lessons/dc-design.html",
      "title": "Divide and conquer tasarımı ve Karatsuba",
      "lecture": "L1 + sınav",
      "min": 54,
@@ -88,15 +107,17 @@
       "Tasarım"
      ]
     }
-   ]
+   ],
+   "note": "Median of medians ve Karatsuba",
+   "exam": "vize"
   },
   {
    "title": "Randomization",
-   "note": "QuickSort, sorting lower bound ve linear sorting",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "quicksort",
+     "file": "lessons/quicksort.html",
      "title": "Randomized algorithms ve QuickSort",
      "lecture": "L5",
      "min": 55,
@@ -107,7 +128,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "linear-sorting",
+     "file": "lessons/linear-sorting.html",
      "title": "Sorting lower bound, CountingSort ve RadixSort",
      "lecture": "L6",
      "min": 55,
@@ -116,15 +139,17 @@
       "Yeni konu"
      ]
     }
-   ]
+   ],
+   "note": "QuickSort, sorting lower bound ve linear sorting",
+   "exam": "vize"
   },
   {
    "title": "Data structures",
-   "note": "Heap, BST ve red-black tree",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "heaps",
+     "file": "lessons/heaps.html",
      "title": "Heap",
      "lecture": "L7",
      "min": 35,
@@ -134,7 +159,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "bst-red-black",
+     "file": "lessons/bst-red-black.html",
      "title": "BST ve red-black tree",
      "lecture": "L7",
      "min": 55,
@@ -143,15 +170,17 @@
       "HW4"
      ]
     }
-   ]
+   ],
+   "note": "Heap, BST ve red-black tree",
+   "exam": "vize"
   },
   {
    "title": "Vize sınavı",
-   "note": "Vize provası, çıkmış formlar ve örnek vizeler",
-   "exam": "vize",
    "items": [
     {
+     "kind": "lesson",
      "slug": "midterm-review",
+     "file": "lessons/midterm-review.html",
      "title": "Vize provası · çıkmış A–D formları",
      "lecture": "L1–7 · Form A–D",
      "min": 65,
@@ -163,7 +192,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "sorting-trace",
+     "file": "lessons/sorting-trace.html",
      "title": "Sorting adım adım",
      "lecture": "L2–L7",
      "min": 20,
@@ -173,38 +204,46 @@
      ]
     },
     {
-     "title": "A–D formları",
-     "file": "exams/2026-2027/cancelled-midterm/README.md"
+     "kind": "note",
+     "file": "exams/archive/2026-2027/cancelled-midterm/README.md",
+     "title": "A–D formları"
     },
     {
-     "title": "A–D formlarının çözümleri",
-     "file": "exams/2026-2027/cancelled-midterm/solutions.md"
+     "kind": "note",
+     "file": "exams/archive/2026-2027/cancelled-midterm/solutions.md",
+     "title": "A–D formlarının çözümleri"
     },
     {
-     "title": "Örnek vize",
-     "file": "exams/2026-2027/sample-midterm.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/sample-midterm.pdf",
+     "title": "Örnek vize"
     },
     {
-     "title": "Örnek vize, A formu",
-     "file": "exams/2026-2027/sample-midterm-form-a.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/sample-midterm-form-a.pdf",
+     "title": "Örnek vize, A formu"
     },
     {
-     "title": "Vize 2020–2021",
-     "file": "exams/2020-2021/midterm.pdf"
+     "kind": "file",
+     "file": "exams/archive/2020-2021/midterm.pdf",
+     "title": "Vize 2020–2021"
     },
     {
-     "title": "Sınav seti 2019–2020",
-     "file": "exams/2019-2020/exams-2019.pdf"
+     "kind": "file",
+     "file": "exams/archive/2019-2020/exams-2019.pdf",
+     "title": "Sınav seti 2019–2020"
     }
-   ]
+   ],
+   "note": "Vize provası, çıkmış formlar ve örnek vizeler",
+   "exam": "vize"
   },
   {
    "title": "Hashing ve graflara giriş",
-   "note": "Hashing, BFS ve DFS; bonus quiz konuları",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "hashing",
+     "file": "lessons/hashing.html",
      "title": "Hashing ve universal hash families",
      "lecture": "L8",
      "min": 48,
@@ -215,7 +254,9 @@
      ]
     },
     {
+     "kind": "lesson",
      "slug": "graphs-bfs-dfs",
+     "file": "lessons/graphs-bfs-dfs.html",
      "title": "Graphs, BFS ve DFS",
      "lecture": "L9",
      "min": 58,
@@ -225,144 +266,194 @@
       "Kâğıt üzerinde"
      ]
     }
-   ]
+   ],
+   "note": "Hashing, BFS ve DFS; bonus quiz konuları",
+   "exam": "final"
   },
   {
    "title": "Graf algoritmaları",
-   "note": "SCC, Dijkstra ve Bellman–Ford",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "strongly-connected-components",
+     "file": "lessons/strongly-connected-components.html",
      "title": "Güçlü bağlı bileşenler (SCC)",
      "lecture": "L10",
      "min": 39,
      "desc": "Bir düğüme gidip geri dönebilir misin? İki DFS turuyla bileşenleri bul ve her bileşeni tek düğüme indir."
     },
     {
+     "kind": "lesson",
      "slug": "dijkstra-bellman-ford",
+     "file": "lessons/dijkstra-bellman-ford.html",
      "title": "Dijkstra ve Bellman–Ford",
      "lecture": "L11",
      "min": 45,
      "desc": "Kenar ağırlıkları değişince en kısa yolu nasıl bulursun? İki yöntemi aynı graf üzerinde izle."
     }
-   ]
+   ],
+   "note": "SCC, Dijkstra ve Bellman–Ford",
+   "exam": "final"
   },
   {
    "title": "Dinamik programlama ve greedy",
-   "note": "En kısa yollar, LCS, Knapsack ve greedy",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "dp-bellman-ford-floyd-warshall",
+     "file": "lessons/dp-bellman-ford-floyd-warshall.html",
      "title": "Dinamik programlama ile en kısa yollar",
      "lecture": "L12",
      "min": 37,
      "desc": "Bellman–Ford’da kenar sayısını, Floyd–Warshall’da ara düğümleri sınırla. Tablonun nasıl dolduğunu izle."
     },
     {
+     "kind": "lesson",
      "slug": "dynamic-programming",
+     "file": "lessons/dynamic-programming.html",
      "title": "LCS, Knapsack ve Independent Set",
      "lecture": "L13",
      "min": 35,
      "desc": "Her tablo hücresinin neyi tuttuğunu tanımla. Alt problemlerden sonucu ve seçilen öğeleri çıkar."
     },
     {
+     "kind": "lesson",
      "slug": "greedy-algorithms",
+     "file": "lessons/greedy-algorithms.html",
      "title": "Greedy algoritmalar",
      "lecture": "L14",
      "min": 43,
      "desc": "Bir seçimin güvenli olduğunu nasıl gösterirsin? Zamanlama ve Huffman örneklerinde kararları izle."
     }
-   ]
+   ],
+   "note": "En kısa yollar, LCS, Knapsack ve greedy",
+   "exam": "final"
   },
   {
    "title": "Ağaçlar, akış ve eşleşme",
-   "note": "MST, max-flow ve Gale–Shapley",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "minimum-spanning-trees",
+     "file": "lessons/minimum-spanning-trees.html",
      "title": "Minimum maliyetli kapsayan ağaç (MST)",
      "lecture": "L15",
      "min": 38,
      "desc": "Tüm düğümleri en düşük maliyetle bağla. Prim ve Kruskal’ın hangi kenarı seçtiğini izle."
     },
     {
+     "kind": "lesson",
      "slug": "max-flow",
+     "file": "lessons/max-flow.html",
      "title": "Maksimum akış ve Ford–Fulkerson",
      "lecture": "L16",
      "min": 37,
      "desc": "Kalan kapasiteyi hesapla, artıran bir yol bul ve bir kesitle sonucun en büyük olduğunu göster."
     },
     {
+     "kind": "lesson",
      "slug": "stable-matching",
+     "file": "lessons/stable-matching.html",
      "title": "Kararlı eşleşme ve Gale–Shapley",
      "lecture": "L17",
      "min": 37,
      "desc": "Teklifleri sırayla izle. İki kişinin eşleşmeyi bozmak isteyip istemediğini kontrol et."
     }
-   ]
+   ],
+   "note": "MST, max-flow ve Gale–Shapley",
+   "exam": "final"
   },
   {
    "title": "Final sınavı",
-   "note": "Çalışma provası, çıkmış finaller ve deneme finalleri",
-   "exam": "final",
    "items": [
     {
+     "kind": "lesson",
      "slug": "final-review",
+     "file": "lessons/final-review.html",
      "title": "Final çalışma provası",
      "lecture": "L18 · Tekrar",
      "min": 33,
      "desc": "Problemden yönteme git. Çıkmış çubuk kesme ve heap sorularını çöz, cevabını adım adım kontrol et."
     },
     {
-     "title": "Final 2026–2027",
-     "file": "exams/2026-2027/final.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/final.pdf",
+     "title": "Final 2026–2027"
     },
     {
-     "title": "Final 2026–2027 çözümleri",
-     "file": "exams/2026-2027/final-solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/final-solutions.pdf",
+     "title": "Final 2026–2027 çözümleri"
     },
     {
-     "title": "Final 2025–2026",
-     "file": "exams/2025-2026/AlgoFinal2025.pdf"
+     "kind": "file",
+     "file": "exams/archive/2025-2026/AlgoFinal2025.pdf",
+     "title": "Final 2025–2026"
     },
     {
-     "title": "Final 2025–2026 çözümleri",
-     "file": "exams/2026-2027/practice-finals/solutions/AlgoFinal2025-Solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/practice-finals/solutions/AlgoFinal2025-Solutions.pdf",
+     "title": "Final 2025–2026 çözümleri"
     },
     {
-     "title": "Deneme finali · Classic",
-     "file": "exams/2026-2027/practice-finals/CSE301-Final-Classic.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/practice-finals/CSE301-Final-Classic.pdf",
+     "title": "Deneme finali · Classic"
     },
     {
-     "title": "Deneme finali · Classic çözümleri",
-     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Classic-Solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/practice-finals/solutions/CSE301-Final-Classic-Solutions.pdf",
+     "title": "Deneme finali · Classic çözümleri"
     },
     {
-     "title": "Deneme finali · Hybrid",
-     "file": "exams/2026-2027/practice-finals/CSE301-Final-Hybrid.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/practice-finals/CSE301-Final-Hybrid.pdf",
+     "title": "Deneme finali · Hybrid"
     },
     {
-     "title": "Deneme finali · Hybrid çözümleri",
-     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Hybrid-Solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/practice-finals/solutions/CSE301-Final-Hybrid-Solutions.pdf",
+     "title": "Deneme finali · Hybrid çözümleri"
     },
     {
-     "title": "Deneme finali · Mixed",
-     "file": "exams/2026-2027/practice-finals/CSE301-Final-Mixed.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/practice-finals/CSE301-Final-Mixed.pdf",
+     "title": "Deneme finali · Mixed"
     },
     {
-     "title": "Deneme finali · Mixed çözümleri",
-     "file": "exams/2026-2027/practice-finals/solutions/CSE301-Final-Mixed-Solutions.pdf"
+     "kind": "file",
+     "file": "exams/archive/2026-2027/practice-finals/solutions/CSE301-Final-Mixed-Solutions.pdf",
+     "title": "Deneme finali · Mixed çözümleri"
     },
     {
-     "title": "Final 2021–2022",
-     "file": "exams/2021-2022/final.pdf"
+     "kind": "file",
+     "file": "exams/archive/2021-2022/final.pdf",
+     "title": "Final 2021–2022"
     },
     {
-     "title": "Final 2020–2021",
-     "file": "exams/2020-2021/final.pdf"
+     "kind": "file",
+     "file": "exams/archive/2020-2021/final.pdf",
+     "title": "Final 2020–2021"
+    }
+   ],
+   "note": "Çalışma provası, çıkmış finaller ve deneme finalleri",
+   "exam": "final"
+  },
+  {
+   "id": "cikmis-sorular",
+   "title": "Soru bankası & sınav arşivi",
+   "note": "Kırpılmış çıkmış sorular ve tüm dönemlerin ham sınav PDF arşivi",
+   "items": [
+    {
+     "kind": "questions",
+     "title": "Tüm çıkmış sorular ve sınav arşivi",
+     "hash": ""
+    },
+    {
+     "kind": "questions",
+     "title": "2021–2022 Finali (çözümlü)",
+     "hash": "2021-2022-final",
+     "count": 3
     }
    ]
   }

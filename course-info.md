@@ -122,7 +122,7 @@ Links use the PDF's own bookmarks, so the pages are exact.
 | 14 | DFS, topological sort, SCC | Ch. 22.3-22.5 |
 
 This outline was the shared plan until Fall 2026-2027, when the course moved to the
-Stanford CS161 lecture order in the [lab](https://akdenizos.org/lab/cse-301/). Week 7 had no lecture
+Stanford CS161 lecture order in the [lab](https://akdenizos.org/lec/cse-301/). Week 7 had no lecture
 (Cumhuriyet Bayramı) and served as the catch-up week before the midterm in week 8.
 
 ## Psudo-code convention

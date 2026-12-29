@@ -1,0 +1,175 @@
+{
+ "$schema": "https://raw.githubusercontent.com/AkdenizOS/.github/main/schemas/questions.schema.json",
+ "version": 2,
+ "groups": [
+  {
+   "id": "2021-2022-final",
+   "title": "2021–2022 Finali",
+   "note": "Akdeniz Üniversitesi CSE 301 final sınavından kırpılmış görselli, ipuçlu ve çözümlü çıkmış sorular",
+   "exam": "final",
+   "primary": true
+  }
+ ],
+ "topics": [
+  {
+   "id": "dynamic-programming",
+   "title": "Dinamik programlama",
+   "lesson": "dynamic-programming"
+  },
+  {
+   "id": "greedy-algorithms",
+   "title": "Greedy algoritmalar",
+   "lesson": "greedy-algorithms"
+  },
+  {
+   "id": "heaps",
+   "title": "Heap ve k-sorted diziler",
+   "lesson": "heaps"
+  }
+ ],
+ "papers": [
+  {
+   "id": "2026-2027-final",
+   "title": "2026–2027 Final",
+   "term": "2026-2027",
+   "exam": "final",
+   "file": "exams/archive/2026-2027/final.pdf",
+   "solutionFile": "exams/archive/2026-2027/final-solutions.pdf"
+  },
+  {
+   "id": "2026-2027-sample-midterm",
+   "title": "2026–2027 Örnek Vize",
+   "term": "2026-2027",
+   "exam": "vize",
+   "file": "exams/archive/2026-2027/sample-midterm.pdf"
+  },
+  {
+   "id": "2026-2027-sample-midterm-a",
+   "title": "2026–2027 Örnek Vize (Form A)",
+   "term": "2026-2027",
+   "exam": "vize",
+   "file": "exams/archive/2026-2027/sample-midterm-form-a.pdf"
+  },
+  {
+   "id": "2026-2027-cancelled-a",
+   "title": "2026–2027 İptal Vize Form A",
+   "term": "2026-2027",
+   "exam": "vize",
+   "file": "exams/archive/2026-2027/cancelled-midterm/form-a.pdf",
+   "solutionFile": "exams/archive/2026-2027/cancelled-midterm/solutions.md"
+  },
+  {
+   "id": "2025-2026-final",
+   "title": "2025–2026 Final",
+   "term": "2025-2026",
+   "exam": "final",
+   "file": "exams/archive/2025-2026/AlgoFinal2025.pdf"
+  },
+  {
+   "id": "2021-2022-final",
+   "title": "2021–2022 Final",
+   "term": "2021-2022",
+   "exam": "final",
+   "file": "exams/archive/2021-2022/final.pdf",
+   "note": "Sorular kırpılmış görsel + çözümleriyle Soru Bankasında"
+  },
+  {
+   "id": "2020-2021-final",
+   "title": "2020–2021 Final",
+   "term": "2020-2021",
+   "exam": "final",
+   "file": "exams/archive/2020-2021/final.pdf",
+   "solutionFile": "exams/archive/2020-2021/final-answered-altungoz.pdf"
+  },
+  {
+   "id": "2020-2021-midterm",
+   "title": "2020–2021 Vize",
+   "term": "2020-2021",
+   "exam": "vize",
+   "file": "exams/archive/2020-2021/midterm.pdf"
+  },
+  {
+   "id": "2020-2021-single-course",
+   "title": "2020–2021 Tek Ders Sınavı",
+   "term": "2020-2021",
+   "exam": "butunleme",
+   "file": "exams/archive/2020-2021/single-course-exam.pdf"
+  },
+  {
+   "id": "2019-2020-exams",
+   "title": "2019–2020 Sınav Seti",
+   "term": "2019-2020",
+   "exam": "other",
+   "file": "exams/archive/2019-2020/exams-2019.pdf"
+  }
+ ],
+ "questions": [
+  {
+   "id": "final-2021-2022-q1",
+   "type": "open",
+   "group": "2021-2022-final",
+   "topics": [
+    "dynamic-programming"
+   ],
+   "exam": "final",
+   "label": "Akdeniz Üniversitesi · 2021–2022 finali, Soru 1",
+   "number": "Soru 1",
+   "image": "exams/crops/final-2021-2022-q1.png",
+   "imageWidth": 1015,
+   "imageHeight": 1490,
+   "imageAlt": "Akdeniz Üniversitesi 2021–2022 Algorithms finalinin birinci sorusu. Çubuğun uzunluğuna göre iki fiyat dizisi veriliyor ve en yüksek satış geliri soruluyor.",
+   "paper": "exams/archive/2021-2022/final.pdf#page=1",
+   "summary": "Rod cutting (çubuk kesme): recurrence, bottom-up algoritma, örtüşen alt problemler ve Θ(n²) karmaşıklık.",
+   "stemHtml": "<p>Uzunluğu $n$ olan bir çubuğun tamamını satacaksın. $j$ uzunluklu bir parça $p[j]$ getiriyor. En yüksek geliri veren kesimleri bulmak için bir bağıntı ve tabandan yukarı algoritma yaz. Alt problemlerin nerede tekrarlandığını ve çalışma süresini açıkla.</p><p>İlk örnekte uzunluklar 1’den 8’e kadar. Fiyatlar sırasıyla <strong>1, 5, 8, 9, 10, 17, 17, 20</strong>. İkinci örnekte yalnızca 1 birimlik parçanın fiyatı 3 oluyor.</p>",
+   "hints": [
+    "İlk parçayı 2 birim seçersen, geriye kaç birim kalır? Bu parçayı hiç kesmeden satma durumunu da seçenekler arasında tut."
+   ],
+   "solutionHtml": "<ol><li>$R[i]$ uzunluğu $i$ olan çubuğun en yüksek satış geliri olsun. $R[0]=0$.</li><li>İlk parçanın uzunluğunu $j$ seçersen $p[j]$ kazanırsın. Kalan $i-j$ birimden alabileceğin en iyi gelir $R[i-j]$. Her olası ilk parçayı dene, en yüksek toplamı al. $$R[i]=\\max_{1\\le j\\le i}(p[j]+R[i-j]).$$</li><li>8 birimden önce 2 kesersen $R[6]$ gerekir. Önce 1, sonra bir kez daha 1 kesersen yine $R[6]$ gerekir. Aynı hücre iki farklı yoldan karşına çıkar ve tabloda bir kez hesaplanır.</li></ol><pre><code>R[0] ← 0\nfor i ← 1…n\n    R[i] ← −∞\n    for j ← 1…i\n        R[i] ← max(R[i], p[j] + R[i − j])\nreturn R[n]</code></pre><p>İlk örnekte $R[0…8]$ değerleri 0, 1, 5, 8, 10, 13, 17, 18 ve 22 olur ($5+17=22$, hiç kesmeden 20). İkinci örnekte sekiz parçanın her biri 3 getirir, toplam 24. Toplam zaman $\\Theta(n^2)$, ek bellek $\\Theta(n)$.</p>"
+  },
+  {
+   "id": "final-2021-2022-q2",
+   "type": "open",
+   "group": "2021-2022-final",
+   "topics": [
+    "greedy-algorithms"
+   ],
+   "exam": "final",
+   "label": "Akdeniz CSE 301 · 2021–2022 finali · Soru 2 (20 puan)",
+   "number": "Soru 2",
+   "points": 20,
+   "image": "exams/crops/final-2021-2022-q2.png",
+   "imageWidth": 1015,
+   "imageHeight": 745,
+   "imageAlt": "2021–2022 CSE 301 finali, soru 2. Birim süreli işlere son teslim tarihi ve kâr veriliyor. Soru bir greedy algoritma tarif etmeni ve seçimin optimal olduğunu kanıtlamanı istiyor.",
+   "paper": "exams/archive/2021-2022/final.pdf#page=2",
+   "summary": "Job sequencing with deadlines: en kârlı işi son tesliminden önceki en geç boş dilime yerleştiren greedy algoritma ve exchange argument kanıtı.",
+   "stemHtml": "<p>Her iş bir zaman birimi sürer. Her dilimde en çok bir iş çalışabilir. Bir iş, numarası son teslim tarihine eşit veya daha küçük bir dilimde biterse kâr getirir. Amacın toplam kârı en büyük yapmak. (a) Algoritmayı sözle tarif et. (b) Greedy seçimin en iyi sonucu koruduğunu kanıtla.</p><div class=\"table-wrap\"><table><thead><tr><th scope=\"col\">İş</th><th scope=\"col\">Son teslim</th><th scope=\"col\">Kâr</th></tr></thead><tbody><tr><th scope=\"row\">a</th><td>2</td><td>100</td></tr><tr><th scope=\"row\">b</th><td>1</td><td>19</td></tr><tr><th scope=\"row\">c</th><td>2</td><td>27</td></tr><tr><th scope=\"row\">d</th><td>1</td><td>25</td></tr><tr><th scope=\"row\">e</th><td>3</td><td>15</td></tr></tbody></table></div>",
+   "hints": [
+    "En çok kâr getiren a için 1 ve 2 boş. a'yı hangi dilime koyarsan son teslimi 1 olan bir işe yer kalır?"
+   ],
+   "solutionHtml": "<p><strong>(a)</strong> İşleri kârı büyükten küçüğe sırala. Her işi, son teslimini aşmayan en geç boş dilime koy. Uygun boş dilim yoksa işi geç.</p><ol><li>a (100) için en geç boş dilim 2 → a'yı 2'ye koy.</li><li>c (27) için 2 dolu, 1 boş → c'yi 1'e koy.</li><li>d (25) ve b (19) için yalnızca 1 uygun, dolu olduğu için geç.</li><li>e (15) için 3 boş → e'yi 3'e koy. Dilim sırası c, a, e ve toplam kâr $27+100+15=142$.</li></ol><p><strong>(b)</strong> Tümevarım (exchange argument): İşlenen her iş $x$'ten sonra greedy seçimleriyle uyumlu bir optimal program vardır. $x$ optimal programda $t&lt;s$ dilimindeyse $s$'ye taşınır ($s$'deki iş $t$'ye alınır ve yine zamanında biter). $x$ optimal programda yoksa $s$'deki iş henüz işlenmemiş olup kârı $x$'ten büyük olamaz; yerine $x$ koymak kârı azaltmaz.</p>"
+  },
+  {
+   "id": "final-2021-2022-q4",
+   "type": "open",
+   "group": "2021-2022-final",
+   "topics": [
+    "heaps"
+   ],
+   "exam": "final",
+   "label": "Akdeniz Üniversitesi · 2021–2022 finali, Soru 4",
+   "number": "Soru 4",
+   "image": "exams/crops/final-2021-2022-q4.png",
+   "imageWidth": 1015,
+   "imageHeight": 325,
+   "imageAlt": "2021–2022 Algorithms finalinin 4. sorusu. Sıralı konumdan en çok k adım uzaktaki öğeleri k artı 1 büyüklüğünde min-heap ile sıralama algoritmasının süre sınırı soruluyor.",
+   "paper": "exams/archive/2021-2022/final.pdf#page=2",
+   "summary": "k-sorted diziyi k+1 boyutlu min-heap ile sıralama: doğruluk gerekçesi ve Θ(n(1 + log(k+1))) sıkı asimptotik sınır.",
+   "stemHtml": "<p>$n$ öğeli dizide $0\\le k&lt;n$. İlk $k+1$ öğeyi min-heap’e koy. Heap’ten her minimumu çıkardığında sonucu yaz ve varsa dizide henüz okunmamış sıradaki öğeyi heap’e ekle. Bu algoritmanın sıkı asimptotik üst sınırını ver ve kısa bir gerekçeyle açıkla.</p>",
+   "hints": [
+    "Sıralı dizide konumu $i$ olan öğe girişte en geç nerede durabilir? Sonra bir çıkarma işleminin maliyetini hesaplarken tüm dizinin boyu yerine heap’in gerçek boyuna bak."
+   ],
+   "solutionHtml": "<p>Sıralı konumu $i$ olan öğe girişte en fazla $i+k$ konumundadır. Döngü $i$. çıktıyı yazarken girişi $\\min(n-1,i+k)$ konumuna kadar okumuştur; dolayısıyla sıradaki en küçük öğe kesinlikle boyutu en çok $k+1$ olan min-heap içindedir.</p><p>İlk heap kurulumu $O(k+1)$, her öğe için bir ekleme ve bir çıkarma $O(1+\\log(k+1))$ sürer: toplam $O(n(1+\\log(k+1)))$. Alt sınır için diziyi $k+1$'lik bloklara bölüp her bloğu kendi içinde karıştırınca $(k+1)!^{\\lfloor n/(k+1)\\rfloor}$ permütasyon elde edilir ve karar ağacı $\\Omega(n\\log(k+1))$ karşılaştırma gerektirir. Sıkı sınır: $\\Theta(n(1+\\log(k+1)))$.</p>"
+  }
+ ]
+}

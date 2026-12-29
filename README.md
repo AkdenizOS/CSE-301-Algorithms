@@ -12,13 +12,13 @@ here too — see [Taking notes](#taking-notes).
 
 ## Midterm preparation · Fall 2026-2027
 
-Start with the [lab's topic-by-topic study path](https://akdenizos.org/lab/cse-301/):
+Start with the [lab's topic-by-topic study path](https://akdenizos.org/lec/cse-301/):
 learn the idea, work a small example, then solve a past question from that topic.
 Scope: **Lectures 1–7**, including the relevant HW1–HW4 and section exercises.
 
 After studying the topics, solve the **[past midterm forms A–D](exams/2026-2027/cancelled-midterm/README.md)**,
 then check the **[worked solutions and paper-exam plan](exams/2026-2027/cancelled-midterm/solutions.md)**
-or use the **[interactive lab review](https://akdenizos.org/lab/cse-301/midterm-review.html)**.
+or use the **[interactive lab review](https://akdenizos.org/lec/cse-301/?konu=midterm-review)**.
 The solutions are a student study resource, not an official answer key.
 
 The exam will be on paper; **date, time and rooms have not yet been announced**.
@@ -26,7 +26,7 @@ See the [exam announcements](resources/2026-2027-fall/Algo_Midterm_Cancellation.
 
 ## How to study with this repository
 
-**1. Start from the lesson you are at** in the [lab](https://akdenizos.org/lab/cse-301/). The lessons follow the order of
+**1. Start from the lesson you are at** in the [lab](https://akdenizos.org/lec/cse-301/). The lessons follow the order of
 [Stanford CS161 Winter 2026](https://stanford-cs161.github.io/winter2026/lectures/), which the 2026-2027 course
 follows (see the [student guide](resources/2026-2027-fall/Algorithms_Student_Guide.pdf)). Slides, labs, exam questions
 and code from earlier years are listed by lecture in [from past terms](resources/from-past-terms.md).
@@ -165,7 +165,7 @@ If the midterm dates change, the lab schedule is adjusted accordingly.
 Fall 2025-2026 used Lab 25% · Assignment 10% · Midterm 25% · Final 40% — see
 [course-info.md](course-info.md#fall-2025-2026-as-taught).
 
-The lesson order in the [lab](https://akdenizos.org/lab/cse-301/) follows Stanford CS161 Winter 2026, as the
+The lesson order in the [lab](https://akdenizos.org/lec/cse-301/) follows Stanford CS161 Winter 2026, as the
 2026-2027 student guide says. Its midterm comes after lecture 10. The Fall 2025
 outline (14 weeks, in [`course-info.md`](course-info.md#fall-2025-2026-as-taught) and
 [`resources/2025-2026-fall/syllabus.pdf`](resources/2025-2026-fall/syllabus.pdf)) covered a

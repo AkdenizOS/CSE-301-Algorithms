@@ -102,46 +102,7 @@ print(etkinlik_sec(etkinlikler))  # ['B', 'D', 'E']</code></pre>
   <h2>Son teslim tarihli işleri sırala</h2>
   <p>Etkinlik seçiminde daha erken biten işi öne aldık ve kalan etkinliklerin sığdığını gösterdik. Sınav sorusunda işlerin başlangıç saatlerini sen belirliyorsun. Bu kez daha kârlı işi uygun en geç zamana koyup bir en iyi programın bu seçime uyabileceğini göstereceksin.</p>
   <p>İşlerin süreleri farklı olsaydı bu değiş tokuşu aynı biçimde yapamazdın. Örneğin son teslimi 2 olan, süresi 2 ve kârı 10 olan bir iş düşün. Aynı tarihe yetişmesi gereken birer saatlik iki iş 6’şar kâr getiriyorsa ilk işi seçmek 10, ikisini seçmek 12 kazandırır. İspatta her taşınan işin tam bir dilime sığması bu yüzden önemlidir.</p>
-  <div class="box box--exam" data-exam="final-2021-2022-q2">
-    <span class="box__label">Akdeniz CSE 301 · 2021–2022 finali · Soru 2 (20 puan)</span>
-    <figure class="greedy-exam-paper">
-      <a href="./exam-papers/final-2021-2022-q2.png">
-        <img src="./exam-papers/final-2021-2022-q2.png" alt="2021–2022 CSE 301 finali, soru 2. Birim süreli işlere son teslim tarihi ve kâr veriliyor. Soru bir greedy algoritma tarif etmeni ve seçimin optimal olduğunu kanıtlamanı istiyor." width="1015" height="745" loading="lazy" />
-      </a>
-      <figcaption class="src">2021–2022 finali, Soru 2 · <a href="./exam-papers/final-2021-2022-q2.png">Soruyu tam boy aç</a> · <a href="https://github.com/AkdenizOS/CSE-301-Algorithms/blob/main/exams/2021-2022/final.pdf#page=2">Sınav kâğıdının tamamı (PDF, sayfa 2)</a></figcaption>
-    </figure>
-    <p>Her iş bir zaman birimi sürer. Her dilimde en çok bir iş çalışabilir. Bir iş, numarası son teslim tarihine eşit veya daha küçük bir dilimde biterse kâr getirir. Amacın toplam kârı en büyük yapmak. (a) Algoritmayı sözle tarif et. (b) Greedy seçimin en iyi sonucu koruduğunu kanıtla.</p>
-    <div class="table-wrap">
-      <table>
-        <thead><tr><th scope="col">İş</th><th scope="col">Son teslim</th><th scope="col">Kâr</th></tr></thead>
-        <tbody>
-          <tr><th scope="row">a</th><td>2</td><td>100</td></tr>
-          <tr><th scope="row">b</th><td>1</td><td>19</td></tr>
-          <tr><th scope="row">c</th><td>2</td><td>27</td></tr>
-          <tr><th scope="row">d</th><td>1</td><td>25</td></tr>
-          <tr><th scope="row">e</th><td>3</td><td>15</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <details class="hint"><summary>İpucu</summary><div>En çok kâr getiren a için 1 ve 2 boş. a'yı hangi dilime koyarsan son teslimi 1 olan bir işe yer kalır?</div></details>
-    <details class="reveal"><summary>Adım adım çözümü ve kanıtı göster</summary><div>
-      <p><strong>(a)</strong> İşleri kârı büyükten küçüğe sırala. Her işi, son teslimini aşmayan en geç boş dilime koy. Uygun boş dilim yoksa işi geç. Kârların negatif olmadığı durumu ele alıyoruz. Negatif kârlı işler verilirse onları programa alma.</p>
-      <ol>
-        <li>a (100) için en geç boş dilim 2. a'yı 2'ye koy.</li>
-        <li>c (27) için 2 dolu, 1 boş. c'yi 1'e koy.</li>
-        <li>d (25) ve b (19) için yalnızca 1 uygun. Bu dilim dolu olduğu için ikisini de geç.</li>
-        <li>e (15) için 3 boş. e'yi 3'e koy. Dilim sırası c, a, e ve toplam kâr $27+100+15=142$.</li>
-      </ol>
-      <p>Sınavdaki a, c, e programı da 142 getirir. a ile c'nin son teslimi 2 olduğu için 1 ve 2'deki yerleri değişebilir. Bu çözümde algoritmanın en geç boş dilim kuralını izlediğimizde c, a, e elde ederiz.</p>
-      <p><strong>(b)</strong> Tümevarım için, işlenen her işten sonra greedy algoritmanın doldurduğu dilimlerle aynı işleri aynı dilimlere koyan bir en iyi programın bulunduğunu gösterelim. Başlangıçta hiç dilim sabitlenmediği için herhangi bir en iyi program yeter.</p>
-      <ol>
-        <li>Yeni iş $x$ için boş dilim yoksa son teslimine kadarki her dilim daha önce sabitlenmiştir. Bunları koruyan bir en iyi programda $x$ de sığamaz.</li>
-        <li>Algoritma $x$'i en geç boş dilim $s$'ye koysun. Mevcut en iyi programda $x$ zaten $s$'deyse seçim korunur. $x$ başka bir $t$ dilimindeyse $t&lt;s$ olmalı, çünkü $s$ uygun boş dilimlerin en geç olanı. $x$'i $s$'ye al. $s$'de bir iş varsa onu $t$'ye taşı. O iş $s$'de zamanında bitiyorsa daha erken $t$'de de zamanında biter. Kâr değişmez.</li>
-        <li>En iyi programda $x$ yoksa onu $s$'ye koy. $s$ doluysa oradaki iş henüz işlenmemiştir. Daha önce alınanlar sabit dilimlerinde, geçilenler ise tüm uygun dilimleri dolu olduğu için bu programda yer alamaz. Henüz işlenmemiş işin kârı, kâr sırası gereği $x$'inkinden büyük olamaz. Onu $x$ ile değiştirmek kârı azaltmaz. $s$ boşsa $x$'i eklemek de kârı azaltmaz.</li>
-      </ol>
-      <p>Her adımda en iyi kârı koruyan bir program greedy seçimleriyle uyumlu kalır. Tarama bitince o programda geçilmiş bir iş bulunamaz. Dolayısıyla elde edilen program en iyi kâra ulaşır.</p>
-    </div></details>
-  </div>
+  <div data-exam-ref="final-2021-2022-q2"></div>
 </section>
 
 <section class="lsec" id="weighted-completion" data-min="4">
