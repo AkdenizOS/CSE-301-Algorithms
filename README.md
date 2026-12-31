@@ -16,8 +16,8 @@ Start with the [lab's topic-by-topic study path](https://akdenizos.org/lec/cse-3
 learn the idea, work a small example, then solve a past question from that topic.
 Scope: **Lectures 1–7**, including the relevant HW1–HW4 and section exercises.
 
-After studying the topics, solve the **[past midterm forms A–D](exams/2026-2027/cancelled-midterm/README.md)**,
-then check the **[worked solutions and paper-exam plan](exams/2026-2027/cancelled-midterm/solutions.md)**
+After studying the topics, solve the **[past midterm forms A–D](exams/archive/2026-2027/cancelled-midterm/README.md)**,
+then check the **[worked solutions and paper-exam plan](exams/archive/2026-2027/cancelled-midterm/solutions.md)**
 or use the **[interactive lab review](https://akdenizos.org/lec/cse-301/?konu=midterm-review)**.
 The solutions are a student study resource, not an official answer key.
 
@@ -43,8 +43,8 @@ opens the file.
 **4. Keep your notes in your own folder** — see [Taking notes](#taking-notes).
 
 **5. Before an exam, go to [`exams/`](exams/README.md).** It has real papers from
-2019 onward, one folder per academic year. [`exams/practice/`](exams/practice/) has
-practice sets with solutions. [`exams/prep/`](exams/prep/) holds compiled analyses
+2019 onward, one folder per academic year. [`exams/archive/practice/`](exams/archive/practice/) has
+practice sets with solutions. [`exams/archive/prep/`](exams/archive/prep/) holds compiled analyses
 written by previous students.
 
 **6. When you get stuck on an implementation**, [`code/`](code/) has working Java and
@@ -56,7 +56,7 @@ Python versions of nearly every algorithm in the course, and
 ```
 README.md        This page
 course-info.md   Resource map (CLRS page offsets), Fall 2025-2026 outline, pseudocode convention, glossary
-exams/           Past papers by academic year (2019-2020 … 2025-2026, undated), practice/ sets, prep/ analyses
+exams/           Past papers by academic year (2019-2020 … 2026-2027, undated), practice/ sets, prep/ analyses
 resources/       books/, bilkent/, lecture-notes/, and resources/<term>/ for what an instructor issued that term
 code/            Java and Python implementations (java/, python/)
 exercises/       Named problem collections, the Crazy Eights case study, practice solutions, problem statements
@@ -90,7 +90,7 @@ changed, fix it there so the next person gets the corrected version.
 | `course-info.md`, `exams/README.md` | **anyone** | When you learn something durable: a new exam pattern, a better source. |
 | `assignments/<term>-<you>/` | **only you** | Your assignments, projects, submissions. Use a lowercase, hyphenated name — `2026-2027-fall-efe-kurucay`, not `Efe Kuruçay`. Material from a term whose author is not known goes in `assignments/<term>-unattributed/`. |
 | `resources/<term>/` | **anyone in that term** | Slides, syllabus and lab sheets the instructor issued that term — they are the same for everyone taking the course that term. |
-| `exams/<YYYY>-<YYYY>/` | **anyone** | When you get hold of a new paper — blank or answered. Put the writer's surname in the filename (`final-answered-altungoz.pdf`). Exam papers never go under `assignments/`. |
+| `exams/archive/<YYYY>-<YYYY>/` | **anyone** | When you get hold of a new paper — blank or answered. Put the writer's surname in the filename (`final-answered-altungoz.pdf`). Exam papers never go under `assignments/`. |
 
 Two students in different years never touch the same file except to improve the
 shared pages — which is the point.
@@ -104,9 +104,9 @@ instructor and the dates, and if the course outline changed, update
 
 | Term | Instructor | What exists |
 |------|-----------|-------------|
-| Fall 2025-2026 | Hüseyin Gökhan Akçay | [resources/2025-2026-fall/](resources/2025-2026-fall/): syllabus, 12 lecture slide decks plus `dp_examples.pdf` (`excluded-from-2025-final/` holds lecture08 and lecture09, dropped from the final's scope), lab questions for 4 groups plus pre-lab exercises, biweekly contest, standalone exercises. Outline and grading in [course-info.md](course-info.md#fall-2025-2026-as-taught). Graded final pages in [exams/2025-2026/](exams/2025-2026/). Efe's contest assignment with Burak Yalçın in [assignments/2025-2026-fall-efe-kurucay/](assignments/2025-2026-fall-efe-kurucay/). |
-| Fall 2026-2027 | Hüseyin Gökhan Akçay · TA Ömer Kuru | Lectures at 09:30 · [labs](#labs-fall-2026-2027) on Mondays in four groups · Paper midterm date/time/rooms TBD · [exam preparation](exams/2026-2027/cancelled-midterm/solutions.md) · [Final, 23/12/2026](exams/2026-2027/final.pdf) ([solutions](exams/2026-2027/final-solutions.pdf)). Student guide and class-prep sheets in [resources/2026-2027-fall/](resources/2026-2027-fall/). Efe — notes in every week file. Exam papers from this term go in `exams/2026-2027/`. |
-| undated | unknown | Student submissions, reference homeworks, an analysis assignment and 2023 scans in [assignments/undated-unattributed/](assignments/undated-unattributed/) — see [assignments/README.md](assignments/README.md). One student's week 1 notes are in [week-01-notes.md](assignments/undated-unattributed/week-01-notes.md). Undated exam paper in [exams/undated/](exams/undated/). |
+| Fall 2025-2026 | Hüseyin Gökhan Akçay | [resources/2025-2026-fall/](resources/2025-2026-fall/): syllabus, 12 lecture slide decks plus `dp_examples.pdf` (`excluded-from-2025-final/` holds lecture08 and lecture09, dropped from the final's scope), lab questions for 4 groups plus pre-lab exercises, biweekly contest, standalone exercises. Outline and grading in [course-info.md](course-info.md#fall-2025-2026-as-taught). Graded final pages in [exams/archive/2025-2026/](exams/archive/2025-2026/). Efe's contest assignment with Burak Yalçın in [assignments/2025-2026-fall-efe-kurucay/](assignments/2025-2026-fall-efe-kurucay/). |
+| Fall 2026-2027 | Hüseyin Gökhan Akçay · TA Ömer Kuru | Lectures at 09:30 · [labs](#labs-fall-2026-2027) on Mondays in four groups · Paper midterm date/time/rooms TBD · [exam preparation](exams/archive/2026-2027/cancelled-midterm/solutions.md) · [Final, 23/12/2026](exams/archive/2026-2027/final.pdf) ([solutions](exams/archive/2026-2027/final-solutions.pdf)). Student guide and class-prep sheets in [resources/2026-2027-fall/](resources/2026-2027-fall/). Efe — notes in every week file. Exam papers from this term go in `exams/archive/2026-2027/`. |
+| undated | unknown | Student submissions, reference homeworks, an analysis assignment and 2023 scans in [assignments/undated-unattributed/](assignments/undated-unattributed/) — see [assignments/README.md](assignments/README.md). One student's week 1 notes are in [week-01-notes.md](assignments/undated-unattributed/week-01-notes.md). Undated exam paper in [exams/archive/undated/](exams/archive/undated/). |
 
 
 ## Textbook

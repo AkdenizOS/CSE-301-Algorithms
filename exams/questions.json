@@ -3,6 +3,13 @@
  "version": 2,
  "groups": [
   {
+   "id": "2026-2027-final",
+   "title": "2026–2027 Finali",
+   "note": "23 Aralık 2026 · Beş açık uçlu soru ve resmî çözüm kâğıdına dayalı Türkçe açıklamalar",
+   "exam": "final",
+   "primary": true
+  },
+  {
    "id": "2021-2022-final",
    "title": "2021–2022 Finali",
    "note": "Akdeniz Üniversitesi CSE 301 final sınavından kırpılmış görselli, ipuçlu ve çözümlü çıkmış sorular",
@@ -25,6 +32,21 @@
    "id": "heaps",
    "title": "Heap ve k-sorted diziler",
    "lesson": "heaps"
+  },
+  {
+   "id": "dijkstra-bellman-ford",
+   "title": "Dijkstra ve Bellman–Ford",
+   "lesson": "dijkstra-bellman-ford"
+  },
+  {
+   "id": "hashing",
+   "title": "Hash tabloları",
+   "lesson": "hashing"
+  },
+  {
+   "id": "dp-bellman-ford-floyd-warshall",
+   "title": "Dinamik programlamayla en kısa yollar",
+   "lesson": "dp-bellman-ford-floyd-warshall"
   }
  ],
  "papers": [
@@ -34,7 +56,8 @@
    "term": "2026-2027",
    "exam": "final",
    "file": "exams/archive/2026-2027/final.pdf",
-   "solutionFile": "exams/archive/2026-2027/final-solutions.pdf"
+   "solutionFile": "exams/archive/2026-2027/final-solutions.pdf",
+   "note": "Beş sorunun görselleri, ipuçları ve çözümleri soru bankasında."
   },
   {
    "id": "2026-2027-sample-midterm",
@@ -170,6 +193,119 @@
     "Sıralı dizide konumu $i$ olan öğe girişte en geç nerede durabilir? Sonra bir çıkarma işleminin maliyetini hesaplarken tüm dizinin boyu yerine heap’in gerçek boyuna bak."
    ],
    "solutionHtml": "<p>Sıralı konumu $i$ olan öğe girişte en fazla $i+k$ konumundadır. Döngü $i$. çıktıyı yazarken girişi $\\min(n-1,i+k)$ konumuna kadar okumuştur; dolayısıyla sıradaki en küçük öğe kesinlikle boyutu en çok $k+1$ olan min-heap içindedir.</p><p>İlk heap kurulumu $O(k+1)$, her öğe için bir ekleme ve bir çıkarma $O(1+\\log(k+1))$ sürer: toplam $O(n(1+\\log(k+1)))$. Alt sınır için diziyi $k+1$'lik bloklara bölüp her bloğu kendi içinde karıştırınca $(k+1)!^{\\lfloor n/(k+1)\\rfloor}$ permütasyon elde edilir ve karar ağacı $\\Omega(n\\log(k+1))$ karşılaştırma gerektirir. Sıkı sınır: $\\Theta(n(1+\\log(k+1)))$.</p>"
+  },
+  {
+   "id": "final-2026-2027-q1",
+   "type": "open",
+   "group": "2026-2027-final",
+   "topics": [
+    "dynamic-programming",
+    "dp-bellman-ford-floyd-warshall"
+   ],
+   "exam": "final",
+   "label": "Akdeniz Üniversitesi · 2026–2027 finali, Soru 1",
+   "number": "Soru 1",
+   "image": "exams/crops/final-2026-2027-q1.png",
+   "imageWidth": 1044,
+   "imageHeight": 1496,
+   "imageAlt": "23 Aralık 2026, soru 1. Kuponlu uçuşlarda en düşük maliyet",
+   "paper": "exams/archive/2026-2027/final.pdf#page=1",
+   "summary": "Kuponlu uçuşlarda en düşük maliyet",
+   "stemHtml": "<p>Yönlü uçuş ağında s’den t’ye en fazla k uçuş ve r yarı fiyat kuponuyla git. Bir uçuşta en fazla bir kupon kullanılabilir. minPrice durumunu, bağıntısını, sözde kodunu ve süresini ver. AYT → MUC için k = 3 ve r = 1 tablosunu doldur. Uçuşlar AYT → IST 60, ESB 40, MUC 280 · ESB → IST 10, MUC 200 · IST → ADB 30, MUC 120 · ADB → MUC 70.</p>",
+   "hints": [
+    "Son uçuşta kupon kullanırsan önceki katmanda kaç kupon kalır?"
+   ],
+   "solutionHtml": "<p>F(v,j,c) = minPrice(v,j,c), s’den v’ye en çok j uçuş ve c kuponla ulaşma maliyetidir. F(s,0,c) = 0, diğer şehirlerde F(v,0,c) = ∞. Yanıt F(t,k,r).</p><pre>for j = 1 … k\n  for c = 0 … r\n    F(:,j,c) ← F(:,j−1,c)\n    for (u,v,w) in E\n      F(v,j,c) ← min(F(v,j,c), F(u,j−1,c)+w)\n      if c &gt; 0\n        F(v,j,c) ← min(F(v,j,c), F(u,j−1,c−1)+w/2)</pre><p>İlk satır daha az uçuşla bulunan yolu korur. Her geçiş j−1 katmanından okur. Süre O(k(r+1)(n+m)), iki katmanla alan O(n(r+1)).</p><pre>c j  AYT IST ESB ADB MUC\n0 0    0   ∞   ∞   ∞   ∞\n0 1    0  60  40   ∞ 280\n0 2    0  50  40  90 180\n0 3    0  50  40  80 160\n1 0    0   ∞   ∞   ∞   ∞\n1 1    0  30  20   ∞ 140\n1 2    0  30  20  60 120\n1 3    0  30  20  60 110</pre><p>AYT → ESB → IST → MUC güzergâhında son bilete kupon uygula. 40 + 10 + 60 = <strong>110</strong>.</p>"
+  },
+  {
+   "id": "final-2026-2027-q2",
+   "type": "open",
+   "group": "2026-2027-final",
+   "topics": [
+    "dynamic-programming",
+    "greedy-algorithms"
+   ],
+   "exam": "final",
+   "label": "Akdeniz Üniversitesi · 2026–2027 finali, Soru 2",
+   "number": "Soru 2",
+   "image": "exams/crops/final-2026-2027-q2.png",
+   "imageWidth": 1044,
+   "imageHeight": 1682,
+   "imageAlt": "23 Aralık 2026, soru 2. Kiriş kesme ve aralık DP",
+   "paper": "exams/archive/2026-2027/final.pdf#page=2",
+   "summary": "Kiriş kesme ve aralık DP",
+   "stemHtml": "<p>L uzunluğundaki kirişi sıralı m işaretten kes. Her kesim, kesilen parçanın o anki uzunluğu kadar tutuyor. C(i,j) bağıntısını, sözde kodu ve süreyi yaz. L = 14 ve işaretler 2, 6, 7, 8 için tabloyu doldur. Her seferinde ortaya en yakın işaretten kesmek optimal mi?</p>",
+   "hints": [
+    "Uçlara 0 ve L ekle. İlk kesimden sonra hangi iki aralık birbirinden bağımsızdır?"
+   ],
+   "solutionHtml": "<p>C(i,j), p[i] ile p[j] arasındaki tüm iç kesimlerin en düşük maliyetidir. Komşu uçlarda kesim yoktur. İlk kesim k olursa iki alt aralığın maliyetine mevcut uzunluk eklenir.</p><pre>p = [0, 2, 6, 7, 8, 14]\nC(i,i+1) = 0  (i = 0 … m)\nfor d = 2 … m+1\n  for i = 0 … m+1−d\n    j = i+d\n    C(i,j) = p[j]−p[i] + min_{i&lt;k&lt;j}(C(i,k)+C(k,j))\n\ni/j  0  1  2  3  4  5\n 0   –  0  6 12 16 30\n 1      –  0  5  8 20\n 2         –  0  2 10\n 3            –  0  7\n 4               –  0\n 5                  –</pre><p>O(m²) hücrede O(m) aday denenir. Süre O(m³), alan O(m²). 8, 2, 6, 7 sırasıyla C(0,5) = 14 + 8 + 6 + 2 = <strong>30</strong>. Ortaya en yakın kesimle 7, 2, 6, 8 sırası 14 + 7 + 5 + 7 = 33 tutar.</p>"
+  },
+  {
+   "id": "final-2026-2027-q3",
+   "type": "open",
+   "group": "2026-2027-final",
+   "topics": [
+    "greedy-algorithms",
+    "dijkstra-bellman-ford"
+   ],
+   "exam": "final",
+   "label": "Akdeniz Üniversitesi · 2026–2027 finali, Soru 3",
+   "number": "Soru 3",
+   "image": "exams/crops/final-2026-2027-q3.png",
+   "imageWidth": 1044,
+   "imageHeight": 1712,
+   "imageAlt": "23 Aralık 2026, soru 3. En geniş yol ve açgözlü seçimin ispatı",
+   "paper": "exams/archive/2026-2027/final.pdf#page=3",
+   "summary": "En geniş yol ve açgözlü seçimin ispatı",
+   "stemHtml": "<p>Yönsüz yol ağında bir rotanın kapasitesi en zayıf yolun ton sınırıdır. Kaynaktan her şehre en yüksek kapasiteyi ve hedefe giden rotayı bulan açgözlü algoritmayı ver, süresini ve doğruluğunu göster. Haritada Antalya’dan Ankara’ya her adımda ziyaret edilmemiş en güçlü komşuyu seçmeyi sınayarak karşı örnek ver.</p>",
+   "hints": [
+    "Yeni yol eklemek rota kapasitesini artırabilir mi? Kesinleşen kümeden çıkan ilk kenara bak."
+   ],
+   "solutionHtml": "<p>cap[s] = ∞, diğerleri −∞. En büyük cap değerini max-heap’ten çıkarıp u’yu kesinleştir. Kesinleşmemiş her komşu için aday = min(cap[u], w(u,v)). Aday daha büyükse cap[v] ve kuyruktaki anahtarı güncelle, parent[v] = u yap. Hedeften parent ile geri yürü ve diziyi ters çevir. Süre O((n+m) log n).</p><p>Her sonlu etiket gerçek bir rotadan gelir ve optimumu aşamaz. Yanlış kesinleşen ilk u’nun optimumu B olsun. En iyi rota üzerinde kesinleşmiş kümeden çıkan ilk (x,y) kenarını al. x doğru kesinleştiği için cap[x] ≥ B ve kenar kapasitesi de en az B. Dolayısıyla x işlendiğinde cap[y] ≥ B olur. Bu, cap[u] &lt; B iken u’nun en büyük etiketle seçilmesiyle çelişir.</p><p>Yerel seçim Antalya → Konya → Ankara ile 22 ton verir. Antalya → Burdur → Denizli → Afyon → Ankara için min(35,38,33,36) = <strong>33 ton</strong>. Bu sınırı aşan kenarlarla Afyon’a Antalya tarafından ulaşılamaz.</p>"
+  },
+  {
+   "id": "final-2026-2027-q4",
+   "type": "open",
+   "group": "2026-2027-final",
+   "topics": [
+    "hashing"
+   ],
+   "exam": "final",
+   "label": "Akdeniz Üniversitesi · 2026–2027 finali, Soru 4",
+   "number": "Soru 4",
+   "image": "exams/crops/final-2026-2027-q4.png",
+   "imageWidth": 1044,
+   "imageHeight": 592,
+   "imageAlt": "23 Aralık 2026, soru 4. Evrensel hash ailelerinde çakışma olasılığı",
+   "paper": "exams/archive/2026-2027/final.pdf#page=4",
+   "summary": "Evrensel hash ailelerinde çakışma olasılığı",
+   "stemHtml": "<p>0, 1, 2, 3 anahtarları için fonksiyon çıktıları sırasıyla h₁ = 0011, h₂ = 0101, h₃ = 0110, h₄ = 0000, h₅ = 1010. İki kovada H₁ = {h₁,h₂,h₃,h₄} ve H₂ = {h₁,h₂,h₄,h₅} evrensel mi? Sabit h₄ tek başına H₁’i geçersiz kılar mı?</p>",
+   "hints": [
+    "Her farklı anahtar çifti için dört fonksiyondan kaçının aynı kovayı verdiğini say."
+   ],
+   "solutionHtml": "<p>Eşit olasılıkla seçilen fonksiyonda her farklı çiftin çakışma olasılığı en fazla 1/2 olmalı.</p><pre>Çift  01 02 03 12 13 23\nH₁     2  2  2  2  2  2\nH₂     2  3  1  1  3  2</pre><p>H₁ evrenseldir. h₄ her çifti çakıştırsa da ailede her çift için toplam oran 2/4. H₂’de 0 ve 2, h₂, h₄ ve h₅ altında çakışır. 3/4 &gt; 1/2 olduğundan H₂ evrensel değildir.</p>"
+  },
+  {
+   "id": "final-2026-2027-q5",
+   "type": "open",
+   "group": "2026-2027-final",
+   "topics": [
+    "dynamic-programming"
+   ],
+   "exam": "final",
+   "label": "Akdeniz Üniversitesi · 2026–2027 finali, Soru 5",
+   "number": "Soru 5",
+   "image": "exams/crops/final-2026-2027-q5.png",
+   "imageWidth": 1044,
+   "imageHeight": 1068,
+   "imageAlt": "23 Aralık 2026, soru 5. En kısa ortak üst dizi (SCS)",
+   "paper": "exams/archive/2026-2027/final.pdf#page=4",
+   "summary": "En kısa ortak üst dizi (SCS)",
+   "stemHtml": "<p>İki diziyi de karakter sırasını koruyarak alt dizi olarak içeren en kısa dizinin uzunluğunu bul. İlk i ve j karakter için S(i,j) bağıntısını ve taban durumlarını yaz. MEAT ve TEAM için tabloyu tamamla.</p>",
+   "hints": [
+    "Son karakterler aynıysa tek harf iki dizinin de son karakterini karşılar."
+   ],
+   "solutionHtml": "<p>S(0,j) = j, S(i,0) = i. Son harfler eşitse S(i,j) = 1 + S(i−1,j−1). Farklıysa son harf yalnız bir diziden gelir. Daha kısa seçeneği alarak S(i,j) = 1 + min(S(i−1,j), S(i,j−1)) buluruz.</p><pre>    ∅ T E A M\n∅   0 1 2 3 4\nM   1 2 3 4 4\nE   2 3 3 4 5\nA   3 4 4 4 5\nT   4 4 5 5 6</pre><p><strong>S(4,4) = 6.</strong> Örneğin MTEATM içinde MEAT ve TEAM sıraları korunur.</p>"
   }
  ]
 }
